@@ -1,255 +1,139 @@
-"use client"
+const CONSULTATION_URL = "https://calendly.com/wildeasewellness/consultation"
+const SESSION_URL = "https://calendly.com/wildeasewellness/new-meeting"
 
-import { Button } from "@/components/ui/button"
-import { Card, CardContent, CardFooter, CardHeader, CardTitle } from "@/components/ui/card"
-import { useEffect, useRef, useState } from "react"
-
-const singleSessions = [
+const offers = [
   {
-    name: "Hypnosis - Mind Reset",
-    duration: "60 min",
-    price: "$70",
-    description: "Reduce stress, shift limiting beliefs, improve focus & confidence",
+    name: "Free Consultation",
+    price: "Free",
+    detail: null,
+    description: "A 15–20 minute call to talk about your goal and see if hypnosis is right for you. No pressure.",
+    cta: "Book Your Free Consultation",
+    href: CONSULTATION_URL,
+    popular: false,
   },
   {
-    name: "Group Guided Meditations",
-    duration: "45 or 60 min",
-    price: "Rates negotiable",
-    description: "Shared, calming meditation sessions to ease stress, quiet the mind, and support deeper rest. Pricing is arranged based on group size and session length.",
+    name: "Single Session",
+    price: "$100 / 60 min",
+    detail: null,
+    description: "One personalized hypnosis session focused on your goal.",
+    cta: "Book a Session",
+    href: SESSION_URL,
+    popular: false,
   },
   {
-    name: "Sound Bath - Vibrational Reset",
-    duration: "30-45 min",
-    price: "$50",
-    description: "Deep relaxation, nervous system reset, emotional release",
+    name: "3-Week Program",
+    price: "$250",
+    detail: null,
+    description: "Two hypnosis sessions plus a follow-up, spread over three weeks for lasting change.",
+    cta: "Start Your Program",
+    href: SESSION_URL,
+    popular: true,
+  },
+  {
+    name: "Premium Transformation",
+    price: "$550",
+    detail: "or 3 payments of $185",
+    description: "Four hypnosis sessions, a custom hypnosis recording with music made just for you, 30 days of message support between sessions, and a free reinforcement session.",
+    cta: "Book a Free Consultation First",
+    href: CONSULTATION_URL,
+    popular: false,
+  },
+  {
+    name: "Group Hypnosis & Guided Meditation",
+    price: "$25 per person",
+    detail: "open sessions · Private groups: rates based on size",
+    description: "Relax, reset, and experience hypnosis in a welcoming group. Perfect for first-timers, friends, workplaces, and studios. In person in Nashville or virtual, 45–60 minutes.",
+    cta: "Book a Group Session",
+    href: CONSULTATION_URL,
+    popular: false,
   },
 ]
 
-const specialtyPrograms = [
-  {
-    name: "Smoke-Free Transformation",
-    duration: "3 weeks",
-    price: "$175",
-    sessions: [
-      "2 Hypnosis Sessions",
-      "1 Follow-Up Session",
-    ],
-    extras: [
-      "Personalized notes after each session",
-      "Take-home strategies for cravings",
-      "Optional hypnosis audio for home",
-      "1-2 check-ins for support",
-    ],
-    benefits: [
-      "Targets subconscious smoking patterns",
-      "Reduces cravings and triggers",
-      "Builds identity as a non-smoker",
-      "Accountability and support for lasting results",
-    ],
-    addOn: "Sound Bath Session (+$40) for relaxation and stress relief",
-  },
-  {
-    name: "Weight Loss & Healthy Habits",
-    duration: "3 weeks",
-    price: "$175",
-    sessions: [
-      "2 Hypnosis Sessions",
-      "1 Follow-Up Session",
-    ],
-    extras: [
-      "Personalized notes after each session",
-      "Take-home strategies for cravings",
-      "Optional hypnosis audio for home",
-      "1-2 check-ins for support",
-    ],
-    benefits: [
-      "Addresses root causes of overeating",
-      "Reduces cravings and emotional triggers",
-      "Builds a healthier self-image",
-      "Sustainable habits for long-term success",
-    ],
-    addOn: "Sound Bath Session (+$40) for relaxation and stress relief",
-  },
-  {
-    name: "Anxiety & Stress Relief",
-    duration: "3 weeks",
-    price: "$175",
-    sessions: [
-      "2 Hypnosis Sessions",
-      "1 Follow-Up Session",
-    ],
-    extras: [
-      "Personalized notes after each session",
-      "Take-home relaxation techniques",
-      "Optional hypnosis audio for home",
-      "1-2 check-ins for support",
-    ],
-    benefits: [
-      "Reduces anxiety and stress responses",
-      "Improves sleep and relaxation",
-      "Builds coping strategies",
-      "Greater peace and emotional balance",
-    ],
-    addOn: "Sound Bath Session (+$40) for deep relaxation",
-  },
-  {
-    name: "Confidence & Self-Esteem",
-    duration: "3 weeks",
-    price: "$175",
-    sessions: [
-      "2 Hypnosis Sessions",
-      "1 Follow-Up Session",
-    ],
-    extras: [
-      "Personalized notes after each session",
-      "Affirmation exercises",
-      "Optional hypnosis audio for home",
-      "1-2 check-ins for support",
-    ],
-    benefits: [
-      "Overcomes self-doubt and fear",
-      "Builds authentic confidence",
-      "Improves performance in work and life",
-      "Lasting positive self-image",
-    ],
-    addOn: "Sound Bath Session (+$40) for deeper relaxation",
-  },
+const focusTags = [
+  "Quit Smoking",
+  "Social Confidence",
+  "Stress Relief",
+  "Better Sleep",
+  "Motivation & Goals",
+  "Healthy Habits",
 ]
 
 export function Packages() {
-  const [isVisible, setIsVisible] = useState(true)
-  const sectionRef = useRef<HTMLElement>(null)
-
-  useEffect(() => {
-    const timer = setTimeout(() => setIsVisible(true), 500)
-
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setIsVisible(true)
-        }
-      },
-      { threshold: 0.05, rootMargin: '100px' }
-    )
-
-    if (sectionRef.current) {
-      observer.observe(sectionRef.current)
-    }
-
-    return () => {
-      observer.disconnect()
-      clearTimeout(timer)
-    }
-  }, [])
-
   return (
-    <section id="packages" ref={sectionRef} className="py-14 sm:py-24 px-4 bg-white relative overflow-hidden">
-      <div
-        className="absolute inset-3 sm:inset-8 md:inset-12 lg:inset-16 rounded-[2rem] shadow-2xl bg-rainbow-flow"
-        aria-hidden="true"
-      >
-        <div className="absolute inset-0 overflow-hidden pointer-events-none">
-          <div className="absolute top-10 left-10 w-48 h-48 rounded-full bg-yellow-400/30 blur-3xl animate-float" />
-          <div className="absolute bottom-10 right-10 w-48 h-48 rounded-full bg-fuchsia-400/30 blur-3xl animate-float animation-delay-200" />
-        </div>
-      </div>
-
-      <div className="max-w-6xl mx-auto relative z-10">
-        <div className={`text-center mb-12 transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
-          <p className="text-fuchsia-700 text-sm sm:text-base md:text-lg tracking-[0.2em] sm:tracking-[0.3em] uppercase mb-4 font-sans font-medium">
-            Investment in Yourself
-          </p>
-          <h2 className="font-display text-3xl sm:text-4xl md:text-6xl text-[#0b0620] mb-6 text-balance">
-            Packages & Pricing
+    <section id="packages" className="py-16 sm:py-24 px-5 bg-cream">
+      <div className="max-w-6xl mx-auto">
+        <div className="max-w-2xl mb-8 sm:mb-10">
+          <p className="section-kicker">Investment</p>
+          <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-[#2c1a3a] mt-3 leading-tight">
+            Packages & pricing
           </h2>
-          <div className="w-24 h-1 bg-gradient-to-r from-yellow-300 to-fuchsia-500 mx-auto rounded-full mb-6" />
-          <p className="text-[#0b0620]/75 max-w-2xl mx-auto leading-relaxed text-lg md:text-xl">
-            Choose the experience that resonates with where you are on your journey.
+          <div className="hairline mt-5" />
+        </div>
+
+        <p className="mb-8 sm:mb-10 max-w-2xl text-sm sm:text-base leading-relaxed text-[#7e3b6d] bg-[#f6eee6] border border-[#eadfd4] rounded-2xl px-4 sm:px-5 py-3">
+          Founding client bonus: My first 10 clients get a free custom hypnosis recording.
+        </p>
+
+        <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-5">
+          {offers.map((offer) => (
+            <article
+              key={offer.name}
+              className={`relative flex flex-col rounded-2xl p-6 sm:p-7 bg-white ${
+                offer.popular
+                  ? "border-2 border-[#9a4a86] shadow-md shadow-[#9a4a86]/10"
+                  : "border border-[#eadfd4]"
+              }`}
+            >
+              {offer.popular && (
+                <span className="absolute -top-3 left-6 inline-flex rounded-full bg-[#9a4a86] px-3 py-1 text-[0.68rem] font-medium tracking-[0.12em] uppercase text-white">
+                  Most Popular
+                </span>
+              )}
+              <p className={`font-display text-[#9a4a86] leading-tight mt-1 ${offer.price.length > 8 ? "text-2xl sm:text-3xl" : "text-3xl"}`}>{offer.price}</p>
+              {offer.detail && (
+                <p className="text-sm text-[#2c1a3a]/50 mt-1">{offer.detail}</p>
+              )}
+              <h3 className="font-display text-2xl text-[#2c1a3a] mt-3 mb-3">{offer.name}</h3>
+              <p className="text-[#2c1a3a]/70 text-[0.95rem] leading-relaxed flex-1 mb-6">
+                {offer.description}
+              </p>
+              <a
+                href={offer.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={`inline-flex min-h-11 items-center justify-center rounded-full text-sm font-medium transition-colors px-4 text-center ${
+                  offer.popular
+                    ? "bg-[#9a4a86] text-white hover:bg-[#7e3b6d]"
+                    : "border border-[#9a4a86]/25 text-[#9a4a86] hover:bg-[#9a4a86] hover:text-white"
+                }`}
+              >
+                {offer.cta}
+              </a>
+            </article>
+          ))}
+        </div>
+
+        <div className="mt-14 sm:mt-16">
+          <h3 className="font-display text-2xl sm:text-3xl text-[#2c1a3a] mb-5">
+            Choose Your Focus
+          </h3>
+          <ul className="flex flex-wrap gap-2">
+            {focusTags.map((tag) => (
+              <li
+                key={tag}
+                className="rounded-full border border-[#eadfd4] bg-white px-4 py-2 text-sm text-[#2c1a3a]/75"
+              >
+                {tag}
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div className="mt-8 sm:mt-10 rounded-2xl border border-[#eadfd4] bg-[#fbf8f4] px-5 py-5 sm:px-7 sm:py-6">
+          <p className="text-sm sm:text-base text-[#2c1a3a]/70 leading-relaxed">
+            <span className="font-semibold text-[#2c1a3a]">My promise: </span>
+            If you smoke again within 30 days of your program, your reinforcement session is free. And if your first session doesn&apos;t feel worth it, tell me and I&apos;ll refund it.
           </p>
-        </div>
-
-        <div className="mb-12">
-          <h3 className="font-display text-xl sm:text-2xl md:text-3xl text-[#0b0620] text-center mb-6">Single-Session Packages</h3>
-          <div className="grid md:grid-cols-3 gap-4">
-            {singleSessions.map((session, index) => (
-              <Card key={session.name} className={`bg-white/95 backdrop-blur-sm border-0 shadow-lg transition-all duration-500 hover:shadow-xl hover:-translate-y-1 flex flex-col ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`} style={{ transitionDelay: `${index * 100}ms` }}>
-                <CardHeader className="pb-2">
-                  <CardTitle className="font-display text-xl text-[#0b0620]">{session.name}</CardTitle>
-                  <div className="flex items-baseline gap-2">
-                    <span className="text-2xl font-display text-fuchsia-600">{session.price}</span>
-                    <span className="text-base text-violet-700">{session.duration}</span>
-                  </div>
-                </CardHeader>
-                <CardContent className="flex-1">
-                  <p className="text-base text-[#0b0620]/80">{session.description}</p>
-                </CardContent>
-                <CardFooter className="pt-0">
-                  <Button asChild className="w-full min-h-12 bg-fuchsia-600 hover:bg-fuchsia-700 text-white rounded-full">
-                    <a href="#contact">Book</a>
-                  </Button>
-                </CardFooter>
-              </Card>
-            ))}
-          </div>
-        </div>
-
-        <div className="mb-12">
-          <h3 className="font-display text-xl sm:text-2xl md:text-3xl text-[#0b0620] text-center mb-6 text-balance">Specialty Programs - Focused Transformation</h3>
-          <p className="text-[#0b0620]/75 text-center mb-8 max-w-2xl mx-auto text-base md:text-lg">Each 3-week program includes 2 hypnosis sessions + 1 follow-up, personalized notes, and ongoing support.</p>
-          <div className="grid md:grid-cols-2 gap-6">
-            {specialtyPrograms.map((program, index) => (
-              <Card key={program.name} className={`bg-white/95 backdrop-blur-sm border-0 shadow-xl transition-all duration-500 hover:shadow-2xl flex flex-col ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`} style={{ transitionDelay: `${index * 100}ms` }}>
-                <CardHeader className="pb-2">
-                  <CardTitle className="font-display text-2xl text-[#0b0620]">{program.name}</CardTitle>
-                  <div className="flex items-baseline gap-2">
-                    <span className="text-3xl font-display text-fuchsia-600">{program.price}</span>
-                    <span className="text-base text-violet-700">{program.duration}</span>
-                  </div>
-                </CardHeader>
-                <CardContent className="flex-1">
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
-                    <div>
-                      <p className="font-medium text-[#0b0620] text-base mb-2">Sessions:</p>
-                      <ul className="space-y-1">
-                        {program.sessions.map(s => (
-                          <li key={s} className="text-sm text-[#0b0620]/80 flex items-start gap-1">
-                            <span className="text-fuchsia-500">•</span>{s}
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                    <div>
-                      <p className="font-medium text-[#0b0620] text-base mb-2">Benefits:</p>
-                      <ul className="space-y-1">
-                        {program.benefits.map(b => (
-                          <li key={b} className="text-sm text-[#0b0620]/80 flex items-start gap-1">
-                            <span className="text-green-500">✓</span>{b}
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  </div>
-                  <p className="text-sm text-center bg-fuchsia-50 p-2 rounded-lg text-fuchsia-700">
-                    <strong>Add-On:</strong> {program.addOn}
-                  </p>
-                </CardContent>
-                <CardFooter className="pt-0">
-                  <Button asChild className="w-full min-h-12 bg-fuchsia-600 hover:bg-fuchsia-700 text-white rounded-full">
-                    <a href="#contact">Book</a>
-                  </Button>
-                </CardFooter>
-              </Card>
-            ))}
-          </div>
-        </div>
-
-        <div className={`text-center transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
-          <Button
-            asChild
-            className="bg-fuchsia-600 text-white hover:bg-fuchsia-700 px-10 py-6 rounded-full text-lg font-medium shadow-xl hover:shadow-2xl transition-all hover:scale-105"
-          >
-            <a href="#contact">Book Your Session</a>
-          </Button>
         </div>
       </div>
     </section>

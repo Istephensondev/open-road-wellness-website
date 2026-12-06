@@ -1,66 +1,65 @@
-import { LOGO_SRC, SITE_EMAIL, SITE_LEGAL_NAME, SITE_NAME, SITE_PHONE, SITE_PHONE_E164, SITE_TAGLINE, SOCIAL } from "@/lib/site"
+import { LOGO_SRC, SITE_EMAIL, SITE_LEGAL_NAME, SITE_LOCATION, SITE_NAME, SITE_PHONE, SITE_PHONE_E164, SITE_TAGLINE, SOCIAL } from "@/lib/site"
 
 export function Footer() {
   const currentYear = new Date().getFullYear()
 
   return (
-    <footer className="pt-10 sm:pt-12 px-4 bg-[#0b0620] text-white pb-[calc(6.5rem+env(safe-area-inset-bottom))] md:pb-12">
+    <footer className="pt-12 sm:pt-16 px-5 bg-[#2c1a3a] text-white pb-[calc(6.5rem+env(safe-area-inset-bottom))] md:pb-12">
       <div className="max-w-5xl mx-auto">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
           <div>
             <div className="flex items-center gap-3 mb-4">
-              <img src={LOGO_SRC} alt="" className="h-12 w-12 rounded-full ring-2 ring-yellow-300" />
-              <h3 className="font-display brand-wordmark text-xl sm:text-2xl leading-none">{SITE_NAME}</h3>
+              <img src={LOGO_SRC} alt="" className="h-11 w-11 rounded-full" />
+              <h3 className="font-display italic text-2xl leading-none text-white">{SITE_NAME}</h3>
             </div>
-            <p className="text-white/70 text-sm leading-relaxed">
-              ✦ {SITE_TAGLINE} ✦
+            <p className="text-white/60 text-sm leading-relaxed capitalize">
+              {SITE_TAGLINE}
             </p>
-            <p className="text-white/70 text-sm leading-relaxed mt-2">
-              Hypnosis, guided meditation, and sound baths for awakening your higher self.
+            <p className="text-white/60 text-sm leading-relaxed mt-2">
+              Hypnosis and guided meditation in {SITE_LOCATION}.
             </p>
           </div>
 
           <div>
-            <h4 className="font-sans text-sm uppercase tracking-wider mb-4 text-yellow-300/90">
+            <h4 className="font-sans text-xs uppercase tracking-[0.18em] mb-4 text-white/50">
               Services
             </h4>
             <ul className="text-sm text-white/70 space-y-2">
-              <li><a href="/hypnosis" className="hover:text-yellow-300 transition-colors">Hypnosis</a></li>
-              <li><a href="/group-guided-meditation" className="hover:text-yellow-300 transition-colors">Group Guided Meditations</a></li>
-              <li><a href="/sound-bath" className="hover:text-yellow-300 transition-colors">Sound Baths</a></li>
+              <li><a href="/hypnosis" className="hover:text-white transition-colors">Hypnosis + Coaching</a></li>
+              <li><a href="/group-guided-meditation" className="hover:text-white transition-colors">Group Hypnosis & Guided Meditation</a></li>
             </ul>
           </div>
 
           <div>
-            <h4 className="font-sans text-sm uppercase tracking-wider mb-4 text-yellow-300/90">
+            <h4 className="font-sans text-xs uppercase tracking-[0.18em] mb-4 text-white/50">
               Contact
             </h4>
             <address className="not-italic text-sm text-white/70 space-y-2">
               <p>
-                <a href={`mailto:${SITE_EMAIL}`} className="hover:text-yellow-300 transition-colors break-all">
+                <a href={`mailto:${SITE_EMAIL}`} className="hover:text-white transition-colors break-all">
                   {SITE_EMAIL}
                 </a>
               </p>
               <p>
-                <a href={`tel:${SITE_PHONE_E164}`} className="hover:text-yellow-300 transition-colors">
+                <a href={`tel:${SITE_PHONE_E164}`} className="hover:text-white transition-colors">
                   {SITE_PHONE}
                 </a>
               </p>
-              <p>Nashville, TN</p>
+              <p>{SITE_LOCATION}</p>
             </address>
           </div>
 
           <div>
-            <h4 className="font-sans text-sm uppercase tracking-wider mb-4 text-yellow-300/90">
-              Follow Along
+            <h4 className="font-sans text-xs uppercase tracking-[0.18em] mb-4 text-white/50">
+              Follow
             </h4>
-            <ul className="flex gap-3" role="list">
+            <ul className="flex gap-2" role="list">
               <li>
                 <a
                   href={SOCIAL.instagram}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex min-h-11 min-w-11 items-center justify-center text-white/70 hover:text-yellow-300 transition-colors"
+                  className="inline-flex min-h-11 min-w-11 items-center justify-center text-white/60 hover:text-white transition-colors"
                   aria-label="Follow us on Instagram"
                 >
                   <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -73,7 +72,7 @@ export function Footer() {
                   href={SOCIAL.tiktok}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex min-h-11 min-w-11 items-center justify-center text-white/70 hover:text-yellow-300 transition-colors"
+                  className="inline-flex min-h-11 min-w-11 items-center justify-center text-white/60 hover:text-white transition-colors"
                   aria-label="Follow us on TikTok"
                 >
                   <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -86,7 +85,7 @@ export function Footer() {
                   href={SOCIAL.facebook}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex min-h-11 min-w-11 items-center justify-center text-white/70 hover:text-yellow-300 transition-colors"
+                  className="inline-flex min-h-11 min-w-11 items-center justify-center text-white/60 hover:text-white transition-colors"
                   aria-label="Connect with us on Facebook"
                 >
                   <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -99,7 +98,7 @@ export function Footer() {
                   href={SOCIAL.youtube}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex min-h-11 min-w-11 items-center justify-center text-white/70 hover:text-yellow-300 transition-colors"
+                  className="inline-flex min-h-11 min-w-11 items-center justify-center text-white/60 hover:text-white transition-colors"
                   aria-label="Subscribe on YouTube"
                 >
                   <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -111,8 +110,8 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="border-t border-white/15 pt-8 text-center">
-          <p className="text-white/60 text-sm font-sans">
+        <div className="border-t border-white/10 pt-8 text-center">
+          <p className="text-white/40 text-sm font-sans">
             {currentYear} {SITE_NAME}. A DBA of {SITE_LEGAL_NAME}. All rights reserved.
           </p>
         </div>

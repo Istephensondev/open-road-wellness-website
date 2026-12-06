@@ -4,31 +4,31 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  --background: oklch(0.985 0.01 300);
-  --foreground: oklch(0.18 0.06 290);
-  --card: oklch(0.995 0.005 300);
-  --card-foreground: oklch(0.18 0.06 290);
-  --popover: oklch(0.995 0.005 300);
-  --popover-foreground: oklch(0.18 0.06 290);
-  --primary: oklch(0.48 0.22 300);
-  --primary-foreground: oklch(0.99 0.01 100);
-  --secondary: oklch(0.94 0.03 300);
-  --secondary-foreground: oklch(0.22 0.08 290);
-  --muted: oklch(0.94 0.02 300);
-  --muted-foreground: oklch(0.48 0.04 290);
-  --accent: oklch(0.86 0.18 95);
-  --accent-foreground: oklch(0.18 0.06 290);
+  --background: oklch(0.975 0.012 75);
+  --foreground: oklch(0.28 0.05 320);
+  --card: oklch(0.995 0.004 80);
+  --card-foreground: oklch(0.28 0.05 320);
+  --popover: oklch(0.995 0.004 80);
+  --popover-foreground: oklch(0.28 0.05 320);
+  --primary: oklch(0.48 0.16 340);
+  --primary-foreground: oklch(0.99 0.01 80);
+  --secondary: oklch(0.95 0.02 80);
+  --secondary-foreground: oklch(0.3 0.05 320);
+  --muted: oklch(0.95 0.015 80);
+  --muted-foreground: oklch(0.5 0.03 320);
+  --accent: oklch(0.82 0.1 85);
+  --accent-foreground: oklch(0.28 0.05 320);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.577 0.245 27.325);
-  --border: oklch(0.88 0.04 300);
-  --input: oklch(0.95 0.02 300);
-  --ring: oklch(0.62 0.22 320);
+  --border: oklch(0.9 0.02 80);
+  --input: oklch(0.96 0.01 80);
+  --ring: oklch(0.55 0.14 340);
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
   --chart-4: oklch(0.828 0.189 84.429);
   --chart-5: oklch(0.769 0.188 70.08);
-  --radius: 0.5rem;
+  --radius: 0.75rem;
   --sidebar: oklch(0.985 0 0);
   --sidebar-foreground: oklch(0.145 0 0);
   --sidebar-primary: oklch(0.205 0 0);
@@ -76,8 +76,8 @@
 
 @theme inline {
   --font-sans: var(--font-sans), 'Inter', system-ui, sans-serif;
-  --font-display: var(--font-display), 'Fredoka', system-ui, sans-serif;
-  --font-serif: var(--font-display), 'Fredoka', system-ui, sans-serif;
+  --font-display: var(--font-display), 'Cormorant Garamond', Georgia, serif;
+  --font-serif: var(--font-display), 'Cormorant Garamond', Georgia, serif;
   --font-mono: 'Geist Mono', 'Geist Mono Fallback';
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -138,7 +138,7 @@
     touch-action: manipulation;
   }
   section[id] {
-    scroll-margin-top: 5.5rem;
+    scroll-margin-top: 6.5rem;
   }
 }
 
@@ -270,48 +270,41 @@
 }
 
 .bg-sunburst {
-  background-color: #fff4dc;
+  background-color: #f8f3ed;
   background-image:
-    radial-gradient(circle at 50% -8%, #ffe566 0%, #ffd36a 16%, #ffc2a8 32%, #ffc1dc 48%, #e9d5ff 68%, #fff8eb 100%),
-    repeating-conic-gradient(
-      from 0deg at 50% -6%,
-      transparent 0deg 22deg,
-      rgba(250, 204, 21, 0.18) 22deg 23deg
-    );
+    radial-gradient(ellipse 90% 70% at 50% -20%, rgba(255, 214, 160, 0.55) 0%, rgba(255, 196, 186, 0.28) 36%, rgba(232, 204, 232, 0.18) 58%, transparent 78%);
 }
 
-.bg-rainbow-flow {
-  background: linear-gradient(165deg, #ffe566 0%, #ffc2a8 38%, #f9a8d4 68%, #d8b4fe 100%);
+.bg-blush {
+  background-color: #f6eee6;
 }
 
-.brand-pill {
-  background: #0b0620;
-  border: 3px solid #facc15;
+.bg-cream {
+  background-color: #fbf8f4;
 }
 
 .brand-wordmark {
-  color: #fde047;
+  color: #2c1a3a;
   font-style: italic;
-  font-weight: 700;
+  font-weight: 600;
   letter-spacing: -0.02em;
-  text-shadow:
-    -2px -2px 0 #f472b6,
-    2px -2px 0 #f472b6,
-    -2px 2px 0 #f472b6,
-    2px 2px 0 #f472b6,
-    0 0 18px rgba(244, 114, 182, 0.45);
-}
-
-@media (max-width: 640px) {
-  .brand-wordmark {
-    text-shadow:
-      -1px -1px 0 #f472b6,
-      1px -1px 0 #f472b6,
-      -1px 1px 0 #f472b6,
-      1px 1px 0 #f472b6;
-  }
 }
 
 .font-display {
-  font-family: var(--font-display), 'Fredoka', ui-rounded, system-ui, sans-serif;
+  font-family: var(--font-display), 'Cormorant Garamond', Georgia, serif;
+}
+
+.section-kicker {
+  font-family: var(--font-sans), Inter, system-ui, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #9a4a86;
+}
+
+.hairline {
+  width: 3rem;
+  height: 1px;
+  background: linear-gradient(90deg, #c9a227, #9a4a86);
 }

@@ -58,28 +58,29 @@ export default async function SeoServicePage({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <Header />
-      <main id="main-content" className="pt-24 sm:pt-28 pb-24 sm:pb-20 px-4 bg-white">
+      <main id="main-content" className="pt-28 sm:pt-32 pb-24 sm:pb-20 px-5 bg-cream">
         <article className="max-w-3xl mx-auto">
-          <p className="text-fuchsia-600 text-xs sm:text-sm tracking-[0.2em] sm:tracking-[0.3em] uppercase mb-4 font-sans font-medium">
+          <p className="section-kicker mb-4">
             {SITE_NAME}
           </p>
-          <h1 className="font-display text-3xl sm:text-4xl md:text-5xl text-[#0b0620] mb-6 leading-tight text-balance">
+          <h1 className="font-display text-3xl sm:text-4xl md:text-5xl text-[#2c1a3a] mb-6 leading-tight text-balance">
             {page.h1}
           </h1>
-          <p className="text-[#0b0620]/75 text-lg leading-relaxed mb-6">
+          <div className="hairline mb-8" />
+          <p className="text-[#2c1a3a]/75 text-lg leading-relaxed mb-6">
             {page.intro}
           </p>
           {page.body.map((paragraph) => (
-            <p key={paragraph.slice(0, 40)} className="text-[#0b0620]/75 text-lg leading-relaxed mb-6">
+            <p key={paragraph.slice(0, 40)} className="text-[#2c1a3a]/75 text-lg leading-relaxed mb-6">
               {paragraph}
             </p>
           ))}
-          <p className="text-[#0b0620]/75 text-lg leading-relaxed mb-10">
+          <p className="text-[#2c1a3a]/75 text-lg leading-relaxed mb-10">
             Based in Nashville, TN — serving Nashville and Middle Tennessee, plus virtual sessions worldwide.
           </p>
           <a
             href="/#contact"
-            className="inline-flex items-center justify-center bg-fuchsia-600 text-white hover:bg-fuchsia-700 px-8 py-4 rounded-full text-base font-medium shadow-lg shadow-fuchsia-600/25 w-full sm:w-auto min-h-12"
+            className="inline-flex items-center justify-center bg-[#9a4a86] text-white hover:bg-[#7e3b6d] px-8 py-4 rounded-full text-base font-medium w-full sm:w-auto min-h-12"
           >
             Get in Touch
           </a>

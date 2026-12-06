@@ -1,14 +1,15 @@
 import type { Metadata, Viewport } from 'next'
-import { Fredoka, Inter } from 'next/font/google'
+import { Cormorant_Garamond, Inter } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
 import { getLocalBusinessJsonLd } from '@/lib/seo'
 import { OG_IMAGE, SITE_NAME, SITE_TAGLINE, SITE_URL } from '@/lib/site'
 import { MobileCta } from '@/components/mobile-cta'
 import './globals.css'
 
-const fredoka = Fredoka({
+const display = Cormorant_Garamond({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
+  style: ["normal", "italic"],
   variable: "--font-display"
 });
 
@@ -21,25 +22,23 @@ export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
   viewportFit: 'cover',
-  themeColor: '#0b0620',
+  themeColor: '#f8f3ed',
 }
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `Hypnosis, Meditation & Sound Baths | ${SITE_NAME}`,
+    default: `Hypnosis & Meditation | ${SITE_NAME}`,
     template: `%s | ${SITE_NAME}`,
   },
-  description: `${SITE_NAME} — ${SITE_TAGLINE}. Certified hypnosis, group guided meditations, and sound baths in Nashville, TN and virtually worldwide.`,
+  description: `${SITE_NAME} — ${SITE_TAGLINE}. Certified hypnosis and group guided meditations in Nashville, TN and virtually worldwide.`,
   keywords: [
     '5D Unleashed',
     'hypnosis Nashville TN',
     'higher self hypnosis',
     'group guided meditation Nashville',
-    'sound bath Nashville',
-    'hypnosis for anxiety Nashville',
+    'hypnosis for stress Nashville',
     'guided meditation Tennessee',
-    'sound healing Nashville TN',
   ],
   authors: [{ name: 'Ivy', url: SITE_URL }],
   creator: SITE_NAME,
@@ -49,7 +48,7 @@ export const metadata: Metadata = {
     url: SITE_URL,
     siteName: SITE_NAME,
     title: `${SITE_NAME} | ${SITE_TAGLINE}`,
-    description: `Certified hypnosis, group guided meditations, and sound baths to awaken your higher self. Based in Nashville, TN with virtual sessions worldwide.`,
+    description: `Certified hypnosis and group guided meditations to awaken your higher self. Based in Nashville, TN with virtual sessions worldwide.`,
     images: [
       {
         url: OG_IMAGE,
@@ -60,7 +59,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: `${SITE_NAME} | ${SITE_TAGLINE}`,
-    description: `Hypnosis, group guided meditations, and sound baths to awaken your higher self.`,
+    description: `Hypnosis and group guided meditations to awaken your higher self.`,
     images: [OG_IMAGE],
   },
   robots: {
@@ -103,7 +102,7 @@ export default function RootLayout({
 
   return (
     <html lang="en">
-      <body className={`${inter.variable} ${fredoka.variable} font-sans antialiased`}>
+      <body className={`${inter.variable} ${display.variable} font-sans antialiased`}>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

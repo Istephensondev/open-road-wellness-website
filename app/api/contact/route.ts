@@ -14,13 +14,11 @@ export async function POST(request: Request) {
     }
 
     const serviceLabels: Record<string, string> = {
-      'hypnosis': 'Hypnosis',
-      'guided-meditation': 'Group Guided Meditations',
-      'sound-bath': 'Sound Bath',
-      'smoke-free': 'Smoke-Free Transformation',
-      'weight-loss': 'Weight Loss & Healthy Habits',
-      'anxiety-relief': 'Anxiety & Stress Relief',
-      'confidence': 'Confidence & Self-Esteem',
+      'consultation': 'Free Consultation',
+      'single-session': 'Single Session',
+      'three-week': '3-Week Program',
+      'premium': 'Premium Transformation',
+      'guided-meditation': 'Group Hypnosis & Guided Meditation',
       'other': 'Other / Not Sure'
     }
 
