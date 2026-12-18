@@ -2,13 +2,13 @@
 
 import { Card, CardDescription, CardTitle } from "@/components/ui/card"
 
-const CONSULTATION_URL = "https://calendly.com/wildeasewellness/consultation"
+const CONSULTATION_URL = "https://calendly.com/5dunleashed-info/30min"
 
 const services = [
   {
     title: "Hypnosis + Coaching",
     href: "/hypnosis",
-    description: "Personalized sessions that combine mindset coaching with hypnosis to help you break habits, build confidence, relax, sleep better, and go after your goals. In person in Nashville or virtual worldwide.",
+    description: "Personalized sessions that combine mindset coaching with hypnosis to help you break habits, build confidence, relax, sleep better, and go after your goals. In person in Nashville, TN, or online.",
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" className="w-6 h-6" aria-hidden="true">
         <circle cx="12" cy="12" r="10" className="opacity-30" />
@@ -20,7 +20,7 @@ const services = [
   {
     title: "Group Hypnosis & Guided Meditation",
     href: "/group-guided-meditation",
-    description: "Relax, reset, and experience hypnosis in a welcoming group setting. Perfect for first-timers, friends, workplaces, and studios. Sessions focus on stress relief, better sleep, confidence, or motivation. Available in person in Nashville or virtually, 45–60 minutes.",
+    description: "Relax, reset, and experience hypnosis in a welcoming group setting. Perfect for first-timers, friends, workplaces, and studios. Sessions focus on stress relief, better sleep, confidence, or motivation. In person in Nashville, TN, or online, 45–60 minutes.",
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" className="w-6 h-6" aria-hidden="true">
         <path d="M12 3c2.5 3 4 5.5 4 8a4 4 0 11-8 0c0-2.5 1.5-5 4-8z" />
@@ -43,16 +43,19 @@ export function AboutServices() {
           <div className="hairline mx-auto mt-5 mb-6" />
           <div className="space-y-4 text-[#2c1a3a]/75 leading-relaxed text-base md:text-lg">
             <p>
-              I&apos;m a certified hypnotist (American School of Hypnosis), musician, and audio engineer. I blend hypnosis, meditation, and sound to help you create real, lasting change.
+              I&apos;m a certified hypnotist and NLP practitioner. I work with people in Nashville and online.
             </p>
             <p>
-              I know what it&apos;s like to feel stuck. Hypnosis helped me let go of habits I&apos;d carried for 16 years, and I&apos;ve seen how fast change can happen when you work with your mind instead of against it.
+              Hypnosis helped me break patterns I&apos;d carried for years. The habits that feel impossible usually aren&apos;t a willpower problem. They run on autopilot, in the subconscious, and that&apos;s where we work.
             </p>
             <p>
-              Whether you want to break a habit, ease stress, sleep better, or step into a more confident version of yourself, I&apos;ll meet you where you are.
+              NLP (Neuro-Linguistic Programming) looks at how your thoughts, words, and habits keep a pattern going. Together, we notice what&apos;s holding you back and build a new pattern that fits the life you want.
+            </p>
+            <p>
+              If you&apos;re ready to let go of an old habit, feel calmer, or trust yourself again, start with a free conversation. No pressure. We&apos;ll see if this is the right fit.
             </p>
             <p className="font-semibold text-[#2c1a3a]">
-              Let&apos;s start with a free conversation.
+              Let&apos;s talk about what&apos;s possible for you.
             </p>
           </div>
           <a
@@ -76,7 +79,7 @@ export function AboutServices() {
             <div className="hairline mt-5" />
           </div>
 
-          <div className="grid md:grid-cols-2 gap-5 max-w-3xl">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
             {services.map((service) => (
               <a key={service.title} href={service.href} className="block group">
                 <Card className="h-full border border-[#eadfd4] bg-white shadow-none hover:shadow-md hover:border-[#dcc9b8] transition-all duration-300">

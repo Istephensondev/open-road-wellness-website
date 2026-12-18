@@ -76,7 +76,7 @@ export default async function SeoServicePage({
             </p>
           ))}
           <p className="text-[#2c1a3a]/75 text-lg leading-relaxed mb-10">
-            Based in Nashville, TN — serving Nashville and Middle Tennessee, plus virtual sessions worldwide.
+            {page.closing}
           </p>
           <a
             href="/#contact"

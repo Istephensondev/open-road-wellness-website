@@ -10,13 +10,10 @@ export function Footer() {
           <div>
             <div className="flex items-center gap-3 mb-4">
               <img src={LOGO_SRC} alt="" className="h-11 w-11 rounded-full" />
-              <h3 className="font-display italic text-2xl leading-none text-white">{SITE_NAME}</h3>
+              <h3 className="font-display italic text-3xl leading-none text-white">{SITE_NAME}</h3>
             </div>
             <p className="text-white/60 text-sm leading-relaxed capitalize">
               {SITE_TAGLINE}
-            </p>
-            <p className="text-white/60 text-sm leading-relaxed mt-2">
-              Hypnosis and guided meditation in {SITE_LOCATION}.
             </p>
           </div>
 
@@ -25,8 +22,8 @@ export function Footer() {
               Services
             </h4>
             <ul className="text-sm text-white/70 space-y-2">
-              <li><a href="/hypnosis" className="hover:text-white transition-colors">Hypnosis + Coaching</a></li>
-              <li><a href="/group-guided-meditation" className="hover:text-white transition-colors">Group Hypnosis & Guided Meditation</a></li>
+              <li><a href="/#freedom" className="hover:text-white transition-colors">Freedom Intensive</a></li>
+              <li><a href="/#freedom" className="hover:text-white transition-colors">Group hypnosis</a></li>
             </ul>
           </div>
 
@@ -111,7 +108,10 @@ export function Footer() {
         </div>
 
         <div className="border-t border-white/10 pt-8 text-center">
-          <p className="text-white/40 text-sm font-sans">
+          <p className="text-white/45 text-sm font-sans leading-relaxed max-w-3xl mx-auto">
+            Hypnosis and NLP are tools for self-improvement and habit change. They are not medical or psychological treatment and do not replace care from a licensed healthcare provider. Results vary from person to person.
+          </p>
+          <p className="text-white/40 text-sm font-sans mt-4">
             {currentYear} {SITE_NAME}. A DBA of {SITE_LEGAL_NAME}. All rights reserved.
           </p>
         </div>

@@ -1,8 +1,8 @@
-# 5D Unleashed
+# Awakened Way Wellness
 
-Website for **5D Unleashed** (`5dunleashed.com`) — hypnosis, group guided meditations, and sound baths. Tagline: *awaken your higher self*.
+Website for **Awakened Way Wellness** (`www.awakenedwaywellness.com`) — hypnosis and NLP coaching in Nashville, TN, and online.
 
-This repo previously powered Open Road Wellness. Brand copy and canonical URLs now point at 5D Unleashed. For buying the domain, connecting it in Vercel, and redirecting `openroadwellness.org`, see [DOMAIN.md](DOMAIN.md).
+The working inbox is still `info@5dunleashed.com`.
 
 This is a [Next.js](https://nextjs.org) project bootstrapped with [v0](https://v0.app).
 

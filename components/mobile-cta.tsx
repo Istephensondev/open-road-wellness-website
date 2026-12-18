@@ -7,7 +7,7 @@ export function MobileCta() {
   const [visible, setVisible] = useState(false)
 
   useEffect(() => {
-    const onScroll = () => setVisible(window.scrollY > 280)
+    const onScroll = () => setVisible(window.scrollY > 720)
     onScroll()
     window.addEventListener("scroll", onScroll, { passive: true })
     return () => window.removeEventListener("scroll", onScroll)
@@ -25,10 +25,12 @@ export function MobileCta() {
           Call {SITE_PHONE}
         </a>
         <a
-          href="/#contact"
-          className="inline-flex min-h-12 items-center justify-center rounded-full bg-[#9a4a86] px-3 text-sm font-medium text-white active:scale-[0.98]"
+          href="https://calendly.com/5dunleashed-info/30min"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex min-h-12 items-center justify-center rounded-full bg-[#9a4a86] px-3 text-sm font-medium text-white active:scale-[0.98] text-center"
         >
-          Book a Session
+          Book your free consultation
         </a>
       </div>
     </div>

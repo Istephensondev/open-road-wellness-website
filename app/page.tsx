@@ -1,9 +1,7 @@
 import type { Metadata } from "next"
 import { Header } from "@/components/header"
 import { Hero } from "@/components/hero"
-import { AboutServices } from "@/components/about-services"
-import { Packages } from "@/components/packages"
-import { Contact } from "@/components/contact"
+import { AboutIvy, CommonQuestions, FinalCta, FreedomIntensive, HowItWorks, Willpower } from "@/components/homepage"
 import { Newsletter } from "@/components/newsletter"
 import { Footer } from "@/components/footer"
 import { SITE_URL } from "@/lib/site"
@@ -20,9 +18,12 @@ export default function Home() {
       <Header />
       <main id="main-content">
         <Hero />
-        <AboutServices />
-        <Packages />
-        <Contact />
+        <Willpower />
+        <HowItWorks />
+        <FreedomIntensive />
+        <AboutIvy />
+        <CommonQuestions />
+        <FinalCta />
         <Newsletter />
       </main>
       <Footer />

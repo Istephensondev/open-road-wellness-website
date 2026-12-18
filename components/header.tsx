@@ -1,17 +1,20 @@
 "use client"
 
 import { useState, useEffect } from "react"
-import { Button } from "@/components/ui/button"
 import { LOGO_SRC, SITE_NAME } from "@/lib/site"
 
 export function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const [isScrolled, setIsScrolled] = useState(false)
+  const [showBook, setShowBook] = useState(false)
 
   useEffect(() => {
     const handleScroll = () => {
+      const onHome = window.location.pathname === "/"
       setIsScrolled(window.scrollY > 50)
+      setShowBook(!onHome || window.scrollY > 720)
     }
+    handleScroll()
     window.addEventListener("scroll", handleScroll)
     return () => window.removeEventListener("scroll", handleScroll)
   }, [])
@@ -25,8 +28,7 @@ export function Header() {
 
   const navItems = [
     { label: "About", id: "about" },
-    { label: "Services", id: "services" },
-    { label: "Packages", id: "packages" },
+    { label: "Hypnosis", id: "freedom" },
   ]
 
   const scrollToSection = (id: string) => {
@@ -70,9 +72,9 @@ export function Header() {
               <img
                 src={LOGO_SRC}
                 alt=""
-                className="h-9 w-9 sm:h-10 sm:w-10 rounded-full shrink-0"
+                className="h-11 w-11 sm:h-12 sm:w-12 rounded-full shrink-0"
               />
-              <span className="font-display brand-wordmark text-xl sm:text-[1.35rem] leading-none truncate">
+              <span className="font-display brand-wordmark text-base sm:text-lg md:text-xl leading-none truncate">
                 {SITE_NAME}
               </span>
             </a>
@@ -88,15 +90,18 @@ export function Header() {
                   </button>
                 </li>
               ))}
-              <li className="ml-2">
-                <Button
-                  size="sm"
-                  className="bg-[#9a4a86] text-white hover:bg-[#7e3b6d] font-sans font-medium rounded-full px-5 py-2 shadow-none"
-                  onClick={() => scrollToSection("contact")}
-                >
-                  Book a Session
-                </Button>
-              </li>
+              {showBook && (
+                <li className="ml-2">
+                  <a
+                    href="https://calendly.com/5dunleashed-info/30min"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center bg-[#9a4a86] text-white hover:bg-[#7e3b6d] font-sans font-medium rounded-full px-5 py-2 text-sm"
+                  >
+                    Book your free consultation
+                  </a>
+                </li>
+              )}
             </ul>
 
             <button
@@ -141,14 +146,19 @@ export function Header() {
                 </button>
               </li>
             ))}
-            <li className="pt-1">
-              <Button
-                className="w-full bg-[#9a4a86] text-white hover:bg-[#7e3b6d] font-sans font-medium rounded-full min-h-12"
-                onClick={() => scrollToSection("contact")}
-              >
-                Book a Session
-              </Button>
-            </li>
+            {showBook && (
+              <li className="pt-1">
+                <a
+                  href="https://calendly.com/5dunleashed-info/30min"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex w-full items-center justify-center bg-[#9a4a86] text-white hover:bg-[#7e3b6d] font-sans font-medium rounded-full min-h-12"
+                  onClick={() => setIsMenuOpen(false)}
+                >
+                  Book your free consultation
+                </a>
+              </li>
+            )}
           </ul>
         </div>
       )}

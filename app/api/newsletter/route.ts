@@ -42,8 +42,8 @@ export async function POST(request: Request) {
           html: `
             <div style="font-family: sans-serif; max-width: 600px; margin: 0 auto;">
               <h2 style="color: #7c3aed;">You're on the list</h2>
-              <p>Thank you for subscribing to the ${SITE_NAME} newsletter.</p>
-              <p>I'll share monthly insights on hypnosis, meditation, and awakening your higher self.</p>
+              <p>Thank you for joining the ${SITE_NAME} newsletter.</p>
+              <p>I'll write when I have something worth sending.</p>
               <p style="color: #666; font-size: 14px; margin-top: 24px;">If you didn't subscribe, you can ignore this email.</p>
             </div>
           `,

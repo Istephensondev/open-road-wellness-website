@@ -4,7 +4,7 @@ import { useState } from "react"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
-import { SITE_EMAIL, SITE_LOCATION, SITE_PHONE, SITE_PHONE_E164 } from "@/lib/site"
+import { SERVICE_AREAS_WITH_VIRTUAL, SITE_EMAIL, SITE_PHONE, SITE_PHONE_E164 } from "@/lib/site"
 
 export function Contact() {
   const [formData, setFormData] = useState({
@@ -15,8 +15,8 @@ export function Contact() {
   })
   const [status, setStatus] = useState<"idle" | "success" | "error">("idle")
 
-  const consultationUrl = "https://calendly.com/wildeasewellness/consultation"
-  const bookSessionUrl = "https://calendly.com/wildeasewellness/new-meeting"
+  const consultationUrl = "https://calendly.com/5dunleashed-info/30min"
+  const bookSessionUrl = "https://calendly.com/5dunleashed-info/30min"
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
@@ -90,7 +90,7 @@ export function Contact() {
           </div>
 
           <div className="space-y-3 text-[#2c1a3a]/70 text-sm sm:text-base leading-relaxed">
-            <p>Based in {SITE_LOCATION}. Serving Nashville, Middle Tennessee, and clients virtually worldwide.</p>
+            <p>{SERVICE_AREAS_WITH_VIRTUAL}</p>
             <p>
               <a href={`tel:${SITE_PHONE_E164}`} className="text-[#9a4a86] hover:underline">{SITE_PHONE}</a>
             </p>

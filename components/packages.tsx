@@ -1,5 +1,5 @@
-const CONSULTATION_URL = "https://calendly.com/wildeasewellness/consultation"
-const SESSION_URL = "https://calendly.com/wildeasewellness/new-meeting"
+const CONSULTATION_URL = "https://calendly.com/5dunleashed-info/30min"
+const SESSION_URL = "https://calendly.com/5dunleashed-info/30min"
 
 const offers = [
   {
@@ -42,7 +42,7 @@ const offers = [
     name: "Group Hypnosis & Guided Meditation",
     price: "$25 per person",
     detail: "open sessions · Private groups: rates based on size",
-    description: "Relax, reset, and experience hypnosis in a welcoming group. Perfect for first-timers, friends, workplaces, and studios. In person in Nashville or virtual, 45–60 minutes.",
+    description: "Relax, reset, and experience hypnosis in a welcoming group. Perfect for first-timers, friends, workplaces, and studios. In person in Nashville, TN, or online, 45–60 minutes.",
     cta: "Book a Group Session",
     href: CONSULTATION_URL,
     popular: false,
@@ -99,8 +99,9 @@ export function Packages() {
               </p>
               <a
                 href={offer.href}
-                target="_blank"
-                rel="noopener noreferrer"
+                {...(offer.href.startsWith("http")
+                  ? { target: "_blank", rel: "noopener noreferrer" }
+                  : {})}
                 className={`inline-flex min-h-11 items-center justify-center rounded-full text-sm font-medium transition-colors px-4 text-center ${
                   offer.popular
                     ? "bg-[#9a4a86] text-white hover:bg-[#7e3b6d]"

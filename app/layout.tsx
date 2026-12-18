@@ -28,17 +28,16 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `Hypnosis & Meditation | ${SITE_NAME}`,
+    default: `Hypnosis and NLP Coaching | ${SITE_NAME}`,
     template: `%s | ${SITE_NAME}`,
   },
-  description: `${SITE_NAME} — ${SITE_TAGLINE}. Certified hypnosis and group guided meditations in Nashville, TN and virtually worldwide.`,
+  description: `${SITE_NAME} — ${SITE_TAGLINE}. Hypnosis and NLP coaching in Nashville, TN, and online.`,
   keywords: [
-    '5D Unleashed',
+    'Awakened Way Wellness',
     'hypnosis Nashville TN',
+    'NLP coaching Nashville',
     'higher self hypnosis',
     'group guided meditation Nashville',
-    'hypnosis for stress Nashville',
-    'guided meditation Tennessee',
   ],
   authors: [{ name: 'Ivy', url: SITE_URL }],
   creator: SITE_NAME,
@@ -48,7 +47,7 @@ export const metadata: Metadata = {
     url: SITE_URL,
     siteName: SITE_NAME,
     title: `${SITE_NAME} | ${SITE_TAGLINE}`,
-    description: `Certified hypnosis and group guided meditations to awaken your higher self. Based in Nashville, TN with virtual sessions worldwide.`,
+    description: `Hypnosis and NLP coaching in Nashville, TN, and online.`,
     images: [
       {
         url: OG_IMAGE,
@@ -59,7 +58,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: `${SITE_NAME} | ${SITE_TAGLINE}`,
-    description: `Hypnosis and group guided meditations to awaken your higher self.`,
+    description: `Hypnosis and NLP coaching in Nashville, TN, and online.`,
     images: [OG_IMAGE],
   },
   robots: {
@@ -88,8 +87,7 @@ export const metadata: Metadata = {
     apple: '/apple-icon.png',
   },
   other: {
-    'geo.region': 'US-TN',
-    'geo.placename': 'Nashville',
+    'geo.placename': 'Nashville, TN',
   },
 }
 

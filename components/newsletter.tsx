@@ -3,8 +3,6 @@
 import { useState } from "react"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
-import { SITE_NAME } from "@/lib/site"
-
 export function Newsletter() {
   const [email, setEmail] = useState("")
   const [status, setStatus] = useState<"idle" | "success" | "error">("idle")
@@ -41,13 +39,12 @@ export function Newsletter() {
       aria-labelledby="newsletter-heading"
     >
       <div className="max-w-2xl mx-auto text-center">
-        <p className="section-kicker">Stay connected</p>
-        <h2 id="newsletter-heading" className="font-display text-3xl sm:text-4xl md:text-5xl text-[#2c1a3a] mt-3 leading-tight text-balance">
-          Join the newsletter
+        <h2 id="newsletter-heading" className="font-display text-3xl sm:text-4xl md:text-5xl text-[#2c1a3a] leading-tight text-balance">
+          Not ready to book yet? Join the newsletter.
         </h2>
         <div className="hairline mx-auto mt-5 mb-6" />
         <p className="text-[#2c1a3a]/70 mb-8 leading-relaxed text-base sm:text-lg">
-          Monthly notes on hypnosis, meditation, and offerings from {SITE_NAME}.
+          Occasional notes on breaking habits, calming stress, and feeling more like yourself.
         </p>
 
         <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-3 max-w-lg mx-auto">
@@ -68,13 +65,13 @@ export function Newsletter() {
             type="submit"
             className="bg-[#9a4a86] text-white hover:bg-[#7e3b6d] font-sans px-8 py-6 rounded-full shadow-none text-base"
           >
-            Subscribe
+            Join the newsletter
           </Button>
         </form>
 
         {status === "success" && (
           <p id="newsletter-status" className="mt-5 text-sm text-[#2c5a3a]" role="status" aria-live="polite">
-            Thank you for subscribing.
+            Thank you. You&apos;re on the list.
           </p>
         )}
         {status === "error" && (
