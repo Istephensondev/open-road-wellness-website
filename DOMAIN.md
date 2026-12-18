@@ -6,6 +6,6 @@ The public site is **https://www.ivythehypnotist.com** (`SITE_URL` in `lib/site.
 
 The older addresses `awakenedwaywellness.com`, `openroadwellness.org`, and `5dunleashed.com` should redirect to `https://www.ivythehypnotist.com`. Those redirects are in `next.config.mjs` and only work after each domain is attached to this Vercel project.
 
-Mail is still **info@5dunleashed.com**. The Zoho mail records are on `5dunleashed.com`. Leave that domain and its DNS in place. Deleting the domain at the registrar, or letting Zoho replace the nameservers, stops the inbox.
+Mail is **info@ivythehypnotist.com** on Zoho. The website forms send to that address. The Zoho mail records are on `ivythehypnotist.com` in Vercel DNS. Leave those MX and TXT records in place.
 
 `/chair-yoga`, `/chair-dance-and-yoga`, `/chair-yoga-and-dance`, `/gentle-movement`, and `/senior-living-wellness` redirect to `/` in `next.config.mjs`.

@@ -3,7 +3,7 @@ export const SITE_URL =
 
 export const SITE_NAME = "Ivy the Hypnotist"
 export const SITE_TAGLINE = "Certified Hypnotist and NLP Coach"
-export const SITE_EMAIL = "info@5dunleashed.com"
+export const SITE_EMAIL = "info@ivythehypnotist.com"
 export const SITE_PHONE = "615-973-1158"
 export const SITE_PHONE_E164 = "+16159731158"
 export const SITE_LOCATION = "Nashville, TN"

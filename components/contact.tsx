@@ -15,8 +15,8 @@ export function Contact() {
   })
   const [status, setStatus] = useState<"idle" | "success" | "error">("idle")
 
-  const consultationUrl = "https://calendly.com/5dunleashed-info/30min"
-  const bookSessionUrl = "https://calendly.com/5dunleashed-info/30min"
+  const consultationUrl = "https://calendly.com/ivythehypnotist-info/30min"
+  const bookSessionUrl = "https://calendly.com/ivythehypnotist-info/30min"
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()

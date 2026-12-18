@@ -1,5 +1,5 @@
-const CONSULTATION_URL = "https://calendly.com/5dunleashed-info/30min"
-const SESSION_URL = "https://calendly.com/5dunleashed-info/30min"
+const CONSULTATION_URL = "https://calendly.com/ivythehypnotist-info/30min"
+const SESSION_URL = "https://calendly.com/ivythehypnotist-info/30min"
 
 const offers = [
   {

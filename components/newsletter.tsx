@@ -5,30 +5,35 @@ import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 export function Newsletter() {
   const [email, setEmail] = useState("")
-  const [status, setStatus] = useState<"idle" | "success" | "error">("idle")
+  const [status, setStatus] = useState<"idle" | "success" | "pending" | "error">("idle")
+  const [submitting, setSubmitting] = useState(false)
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
-    if (email) {
-      try {
-        const response = await fetch('/api/newsletter', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ email })
-        })
+    if (!email || submitting) return
 
-        if (response.ok) {
-          setStatus("success")
-          setEmail("")
-          setTimeout(() => setStatus("idle"), 5000)
-        } else {
-          setStatus("error")
-          setTimeout(() => setStatus("idle"), 5000)
-        }
-      } catch {
+    setSubmitting(true)
+    try {
+      const response = await fetch('/api/newsletter', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email })
+      })
+      const payload = await response.json().catch(() => ({}))
+
+      if (response.ok) {
+        setStatus(payload.pending ? "pending" : "success")
+        setEmail("")
+        setTimeout(() => setStatus("idle"), 5000)
+      } else {
         setStatus("error")
         setTimeout(() => setStatus("idle"), 5000)
       }
+    } catch {
+      setStatus("error")
+      setTimeout(() => setStatus("idle"), 5000)
+    } finally {
+      setSubmitting(false)
     }
   }
 
@@ -63,6 +68,7 @@ export function Newsletter() {
           />
           <Button
             type="submit"
+            disabled={submitting}
             className="bg-[#8f5356] text-white hover:bg-[#734044] font-sans px-8 py-6 rounded-full shadow-none text-base"
           >
             Join the newsletter
@@ -72,6 +78,11 @@ export function Newsletter() {
         {status === "success" && (
           <p id="newsletter-status" className="mt-5 text-sm text-[#2c5a3a]" role="status" aria-live="polite">
             Thank you. You&apos;re on the list.
+          </p>
+        )}
+        {status === "pending" && (
+          <p id="newsletter-status" className="mt-5 text-sm text-[#2c5a3a]" role="status" aria-live="polite">
+            Thank you. Check your inbox to confirm.
           </p>
         )}
         {status === "error" && (

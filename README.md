@@ -2,7 +2,7 @@
 
 Website for **Ivy the Hypnotist** (`www.ivythehypnotist.com`) — hypnosis and NLP coaching in Nashville, TN, and online.
 
-The working inbox is still `info@5dunleashed.com`.
+The public inbox is `info@ivythehypnotist.com`.
 
 This is a [Next.js](https://nextjs.org) project bootstrapped with [v0](https://v0.app).
 
