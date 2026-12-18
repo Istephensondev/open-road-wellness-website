@@ -28,12 +28,12 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `Hypnosis and NLP Coaching | ${SITE_NAME}`,
+    default: `${SITE_NAME} | ${SITE_TAGLINE}`,
     template: `%s | ${SITE_NAME}`,
   },
   description: `${SITE_NAME} — ${SITE_TAGLINE}. Hypnosis and NLP coaching in Nashville, TN, and online.`,
   keywords: [
-    'Awakened Way Wellness',
+    'Ivy',
     'hypnosis Nashville TN',
     'NLP coaching Nashville',
     'higher self hypnosis',

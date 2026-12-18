@@ -1,12 +1,12 @@
-import { SITE_EMAIL, SITE_LEGAL_NAME, SITE_NAME, SITE_PHONE_E164, SITE_URL, AREAS_SERVED, OG_IMAGE, SOCIAL, SERVICE_AREAS_WITH_VIRTUAL } from "@/lib/site"
+import { SITE_EMAIL, SITE_NAME, SITE_PHONE_E164, SITE_URL, AREAS_SERVED, OG_IMAGE, SOCIAL, SERVICE_AREAS_WITH_VIRTUAL } from "@/lib/site"
 
 export const seoPages = [
   {
     slug: "hypnosis",
     title: "Hypnosis in Nashville and online",
     description:
-      "Certified hypnosis with Awakened Way Wellness in Nashville, TN, and online. Sessions support stress relief, better sleep, habit change, confidence, and awakening your higher self.",
-    h1: "Hypnosis to Awaken Your Higher Self",
+      "Certified hypnosis with Ivy in Nashville, TN, and online. Sessions support stress relief, better sleep, habit change, and confidence.",
+    h1: "Hypnosis in Nashville and online",
     intro:
       "As a certified hypnosis practitioner, I guide clients into a deeply relaxed, focused state where the subconscious mind can reframe limiting beliefs and support lasting change.",
     body: [
@@ -71,7 +71,6 @@ export function getLocalBusinessJsonLd() {
     "@type": ["LocalBusiness", "HealthAndBeautyBusiness"],
     "@id": `${SITE_URL}#business`,
     name: SITE_NAME,
-    legalName: SITE_LEGAL_NAME,
     alternateName: SITE_NAME,
     url: SITE_URL,
     image: `${SITE_URL}${OG_IMAGE}`,

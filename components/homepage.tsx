@@ -3,10 +3,10 @@ import { SITE_EMAIL, SITE_PHONE, SITE_PHONE_E164 } from "@/lib/site"
 export const CONSULTATION_URL = "https://calendly.com/5dunleashed-info/30min"
 
 export const primaryButtonClass =
-  "inline-flex min-h-12 items-center justify-center rounded-full bg-[#9a4a86] px-6 sm:px-8 text-base font-medium text-white hover:bg-[#7e3b6d] transition-colors text-center"
+  "inline-flex min-h-12 items-center justify-center rounded-full bg-[#8f5356] px-6 sm:px-8 text-base font-medium text-white hover:bg-[#734044] transition-colors text-center"
 
 export const secondaryButtonClass =
-  "inline-flex min-h-12 items-center justify-center rounded-full border border-[#2c1a3a]/15 bg-white px-6 sm:px-8 text-base font-medium text-[#2c1a3a] hover:bg-[#fbf8f4] transition-colors text-center"
+  "inline-flex min-h-12 items-center justify-center rounded-full border border-[#3c2a2c]/15 bg-white px-6 sm:px-8 text-base font-medium text-[#3c2a2c] hover:bg-[#fbf5f3] transition-colors text-center"
 
 export function PhotoSpot({ className = "" }: { className?: string }) {
   return (
@@ -87,11 +87,11 @@ export function Willpower() {
     <section className="rise py-16 sm:py-24 px-5 bg-blush">
       <div className="max-w-2xl mx-auto">
         <p className="section-kicker">Why willpower isn&apos;t enough</p>
-        <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-[#2c1a3a] mt-3 leading-tight">
+        <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-[#3c2a2c] mt-3 leading-tight">
           You know what you want to change. So why does it feel so hard?
         </h2>
         <div className="hairline mt-5 mb-6" />
-        <div className="space-y-4 text-[#2c1a3a]/75 text-base md:text-lg leading-relaxed">
+        <div className="space-y-4 text-[#3c2a2c]/75 text-base md:text-lg leading-relaxed">
           <p>
             It&apos;s not about willpower, and it&apos;s not about you. Most habits live in the subconscious, the part of your mind that runs on autopilot and holds on to what feels familiar. Willpower tries to argue with it. Hypnosis gently speaks to it. When your subconscious learns a new pattern, change starts to feel natural.
           </p>
@@ -105,16 +105,16 @@ export function HowItWorks() {
   return (
     <section className="rise py-16 sm:py-24 px-5 bg-cream">
       <div className="max-w-6xl mx-auto">
-        <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-[#2c1a3a] leading-tight">
+        <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-[#3c2a2c] leading-tight">
           How it works
         </h2>
         <div className="hairline mt-5 mb-10" />
         <ol className="grid md:grid-cols-3 gap-5">
           {steps.map((step, index) => (
-            <li key={step.title} className="soft-card rounded-2xl border border-[#eadfd4] bg-white p-6 sm:p-7">
-              <p className="step-mark font-display text-4xl text-[#9a4a86] leading-none">{index + 1}</p>
-              <h3 className="font-display text-2xl text-[#2c1a3a] mt-4">{step.title}</h3>
-              <p className="mt-3 text-[#2c1a3a]/75 leading-relaxed">{step.body}</p>
+            <li key={step.title} className="soft-card rounded-2xl border border-[#ead5d1] bg-white p-6 sm:p-7">
+              <p className="step-mark font-display text-4xl text-[#8f5356] leading-none">{index + 1}</p>
+              <h3 className="font-display text-2xl text-[#3c2a2c] mt-4">{step.title}</h3>
+              <p className="mt-3 text-[#3c2a2c]/75 leading-relaxed">{step.body}</p>
             </li>
           ))}
         </ol>
@@ -128,11 +128,11 @@ export function FreedomIntensive() {
     <section id="freedom" className="rise py-16 sm:py-24 px-5 bg-blush">
       <div className="max-w-6xl mx-auto">
         <p className="section-kicker">Hypnosis in Nashville and online</p>
-        <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-[#2c1a3a] mt-3 leading-tight">
+        <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-[#3c2a2c] mt-3 leading-tight">
           The Freedom Intensive
         </h2>
         <div className="hairline mt-5 mb-6" />
-        <p className="max-w-2xl text-[#2c1a3a]/75 text-base md:text-lg leading-relaxed mb-10">
+        <p className="max-w-2xl text-[#3c2a2c]/75 text-base md:text-lg leading-relaxed mb-10">
           The Freedom Intensive: one focused session designed to break the pattern for good.
         </p>
         <div className="grid md:grid-cols-3 gap-5 items-stretch">
@@ -142,24 +142,24 @@ export function FreedomIntensive() {
               className={`relative flex flex-col rounded-2xl p-6 sm:p-7 ${
                 offer.signature
                   ? "signature-frame bg-white"
-                  : "soft-card border border-[#eadfd4] bg-white"
+                  : "soft-card border border-[#ead5d1] bg-white"
               }`}
             >
               {offer.signature && (
-                <span className="absolute -top-3 left-6 inline-flex rounded-full bg-[#9a4a86] px-3 py-1 text-[0.68rem] font-medium tracking-[0.12em] uppercase text-white">
+                <span className="absolute -top-3 left-6 inline-flex rounded-full bg-[#8f5356] px-3 py-1 text-[0.68rem] font-medium tracking-[0.12em] uppercase text-white">
                   Signature
                 </span>
               )}
-              <p className="font-display text-4xl text-[#9a4a86] leading-none mt-1">{offer.price}</p>
+              <p className="font-display text-4xl text-[#8f5356] leading-none mt-1">{offer.price}</p>
               {offer.detail && (
-                <p className="text-sm text-[#2c1a3a]/60 mt-2 leading-relaxed">{offer.detail}</p>
+                <p className="text-sm text-[#3c2a2c]/60 mt-2 leading-relaxed">{offer.detail}</p>
               )}
-              <h3 className="font-display text-2xl text-[#2c1a3a] mt-4">{offer.name}</h3>
-              <p className="mt-3 text-[#2c1a3a]/75 leading-relaxed flex-1">{offer.description}</p>
+              <h3 className="font-display text-2xl text-[#3c2a2c] mt-4">{offer.name}</h3>
+              <p className="mt-3 text-[#3c2a2c]/75 leading-relaxed flex-1">{offer.description}</p>
             </article>
           ))}
         </div>
-        <p className="mt-8 rounded-2xl border border-[#eadfd4] bg-[#fbf8f4] px-5 py-5 sm:px-7 text-[#2c1a3a] leading-relaxed">
+        <p className="mt-8 rounded-2xl border border-[#ead5d1] bg-[#fbf5f3] px-5 py-5 sm:px-7 text-[#3c2a2c] leading-relaxed">
           <span className="font-semibold">The 90-Day Freedom Promise: </span>
           If the old habit creeps back within 90 days of your Freedom Intensive, come back for a reinforcement session at no cost.
         </p>
@@ -167,9 +167,9 @@ export function FreedomIntensive() {
           <a href={CONSULTATION_URL} target="_blank" rel="noopener noreferrer" className={primaryButtonClass}>
             Book your free consultation
           </a>
-          <p className="text-[#2c1a3a]/75 leading-relaxed">
+          <p className="text-[#3c2a2c]/75 leading-relaxed">
             Not ready for one-on-one? Join a group hypnosis session for $25.{" "}
-            <a href="#contact" className="text-[#9a4a86] underline underline-offset-4">
+            <a href="#contact" className="text-[#8f5356] underline underline-offset-4">
               See upcoming dates
             </a>
           </p>
@@ -182,14 +182,14 @@ export function FreedomIntensive() {
 export function AboutIvy() {
   return (
     <section id="about" className="rise py-16 sm:py-24 px-5 bg-blush">
-      <div className="max-w-5xl mx-auto grid md:grid-cols-[16rem_minmax(0,1fr)] lg:grid-cols-[18rem_minmax(0,1fr)] gap-10 lg:gap-16 items-start">
-        <PhotoSpot className="max-w-xs mx-auto md:max-w-none md:mx-0 md:sticky md:top-28" />
-        <div>
-          <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-[#2c1a3a] leading-tight">
+      <div className="mx-auto flex max-w-6xl flex-col items-center gap-10 md:flex-row md:items-start md:gap-14">
+        <PhotoSpot className="w-full max-w-[16rem] shrink-0" />
+        <div className="w-full max-w-3xl">
+          <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-[#3c2a2c] leading-tight">
             Hi, I&apos;m Ivy.
           </h2>
           <div className="hairline mt-5 mb-6" />
-          <div className="space-y-4 text-[#2c1a3a]/75 text-base md:text-lg leading-relaxed">
+          <div className="space-y-4 text-[#3c2a2c]/75 text-base md:text-lg leading-relaxed">
             <p>
               I&apos;m a certified hypnotist and NLP practitioner. I work with people in Nashville and online.
             </p>
@@ -203,7 +203,7 @@ export function AboutIvy() {
               If you&apos;re ready to let go of an old habit, feel calmer, or trust yourself again, start with a free conversation. No pressure. We&apos;ll see if this is the right fit.
             </p>
           </div>
-          <p className="mt-6 text-sm text-[#2c1a3a]/70 leading-relaxed">
+          <p className="mt-6 text-sm text-[#3c2a2c]/70 leading-relaxed">
             Certified Hypnotist · American School of Hypnosis
             <br />
             NLP Practitioner
@@ -218,15 +218,15 @@ export function CommonQuestions() {
   return (
     <section id="questions" className="rise py-16 sm:py-24 px-5 bg-cream">
       <div className="max-w-3xl mx-auto">
-        <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-[#2c1a3a] leading-tight">
+        <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-[#3c2a2c] leading-tight">
           Common questions
         </h2>
         <div className="hairline mt-5 mb-8" />
         <div className="space-y-8">
           {questions.map((item) => (
             <div key={item.q}>
-              <h3 className="font-display text-2xl text-[#2c1a3a]">{item.q}</h3>
-              <p className="mt-2 text-[#2c1a3a]/75 leading-relaxed">{item.a}</p>
+              <h3 className="font-display text-2xl text-[#3c2a2c]">{item.q}</h3>
+              <p className="mt-2 text-[#3c2a2c]/75 leading-relaxed">{item.a}</p>
             </div>
           ))}
         </div>
@@ -239,11 +239,11 @@ export function FinalCta() {
   return (
     <section id="contact" className="rise py-16 sm:py-24 px-5 bg-blush">
       <div className="max-w-2xl mx-auto text-center">
-        <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-[#2c1a3a] leading-tight text-balance">
+        <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-[#3c2a2c] leading-tight text-balance">
           Ready for something to finally feel different?
         </h2>
         <div className="hairline mx-auto mt-5 mb-6" />
-        <p className="text-[#2c1a3a]/75 text-base md:text-lg leading-relaxed">
+        <p className="text-[#3c2a2c]/75 text-base md:text-lg leading-relaxed">
           Your free 20-minute consultation is the first step. No pressure, just a real conversation about what you want to change.
         </p>
         <a
@@ -254,10 +254,10 @@ export function FinalCta() {
         >
           Book your free consultation
         </a>
-        <p className="mt-8 text-sm sm:text-base text-[#2c1a3a]/70 leading-relaxed">
-          <a href={`tel:${SITE_PHONE_E164}`} className="text-[#9a4a86] hover:underline">{SITE_PHONE}</a>
+        <p className="mt-8 text-sm sm:text-base text-[#3c2a2c]/70 leading-relaxed">
+          <a href={`tel:${SITE_PHONE_E164}`} className="text-[#8f5356] hover:underline">{SITE_PHONE}</a>
           {" · "}
-          <a href={`mailto:${SITE_EMAIL}`} className="text-[#9a4a86] hover:underline break-all">{SITE_EMAIL}</a>
+          <a href={`mailto:${SITE_EMAIL}`} className="text-[#8f5356] hover:underline break-all">{SITE_EMAIL}</a>
           {" · Nashville, TN · Online sessions available"}
         </p>
       </div>

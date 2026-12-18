@@ -1,6 +1,6 @@
-# Awakened Way Wellness
+# Ivy the Hypnotist | Certified Hypnotist and NLP Coach
 
-Website for **Awakened Way Wellness** (`www.awakenedwaywellness.com`) — hypnosis and NLP coaching in Nashville, TN, and online.
+Website for **Ivy the Hypnotist** (`www.ivythehypnotist.com`) — hypnosis and NLP coaching in Nashville, TN, and online.
 
 The working inbox is still `info@5dunleashed.com`.
 
