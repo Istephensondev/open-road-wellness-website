@@ -4,22 +4,30 @@ import { CONSULTATION_URL, primaryButtonClass } from "@/components/homepage"
 export function Hero() {
   return (
     <section className="relative overflow-hidden bg-sunburst">
+      <div className="sun-field" aria-hidden="true">
+        <div className="sun-rays" />
+        <div className="sun-rays sun-rays-reverse" />
+        <div className="sun-core" />
+        <span className="sun-spark sun-spark-a" />
+        <span className="sun-spark sun-spark-b" />
+        <span className="sun-spark sun-spark-c" />
+      </div>
       <div className="relative z-10 max-w-3xl mx-auto px-5 pt-28 sm:pt-32 md:pt-36 pb-16 sm:pb-20 text-center">
-        <h1 className="font-display brand-wordmark text-4xl sm:text-5xl leading-[1.05]">
+        <h1 className="hero-line font-display brand-wordmark text-4xl sm:text-5xl leading-[1.05]">
           {SITE_NAME}
         </h1>
-        <p className="font-display italic text-2xl sm:text-3xl text-[#9a4a86] mt-5">
+        <p className="hero-line hero-delay-1 font-display italic text-2xl sm:text-3xl text-[#9a4a86] mt-5">
           Your way forward starts here.
         </p>
-        <p className="mt-3 text-[#2c1a3a] text-base sm:text-lg tracking-wide">
+        <p className="hero-line hero-delay-2 mt-3 text-[#2c1a3a] text-base sm:text-lg tracking-wide">
           Hypnosis · NLP Coaching
         </p>
-        <div className="mt-8">
+        <div className="hero-line hero-delay-3 mt-8">
           <a
             href={CONSULTATION_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className={primaryButtonClass}
+            className={`${primaryButtonClass} cta-glow`}
           >
             Book your free consultation
           </a>

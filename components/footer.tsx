@@ -6,10 +6,13 @@ export function Footer() {
   return (
     <footer className="pt-12 sm:pt-16 px-5 bg-[#2c1a3a] text-white pb-[calc(6.5rem+env(safe-area-inset-bottom))] md:pb-12">
       <div className="max-w-5xl mx-auto">
+        <div className="rainbow-rule mb-10" aria-hidden="true" />
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
           <div>
             <div className="flex items-center gap-3 mb-4">
-              <img src={LOGO_SRC} alt="" className="h-11 w-11 rounded-full" />
+              <span className="logo-halo">
+                <img src={LOGO_SRC} alt="" className="h-11 w-11 rounded-full" />
+              </span>
               <h3 className="font-display italic text-3xl leading-none text-white">{SITE_NAME}</h3>
             </div>
             <p className="text-white/60 text-sm leading-relaxed capitalize">

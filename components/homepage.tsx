@@ -10,11 +10,13 @@ export const secondaryButtonClass =
 
 export function PhotoSpot({ className = "" }: { className?: string }) {
   return (
-    <img
-      src="/images/ivy-headshot.jpg"
-      alt="Ivy"
-      className={`aspect-[3/4] w-full rounded-3xl border border-[#eadfd4] object-cover object-[center_20%] ${className}`}
-    />
+    <div className={`portrait-frame ${className}`}>
+      <img
+        src="/images/ivy-headshot.jpg"
+        alt="Ivy"
+        className="aspect-[3/4] w-full object-cover object-[center_20%]"
+      />
+    </div>
   )
 }
 
@@ -82,7 +84,7 @@ const questions = [
 
 export function Willpower() {
   return (
-    <section className="py-16 sm:py-24 px-5 bg-blush">
+    <section className="rise py-16 sm:py-24 px-5 bg-blush">
       <div className="max-w-2xl mx-auto">
         <p className="section-kicker">Why willpower isn&apos;t enough</p>
         <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-[#2c1a3a] mt-3 leading-tight">
@@ -101,7 +103,7 @@ export function Willpower() {
 
 export function HowItWorks() {
   return (
-    <section className="py-16 sm:py-24 px-5 bg-cream">
+    <section className="rise py-16 sm:py-24 px-5 bg-cream">
       <div className="max-w-6xl mx-auto">
         <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-[#2c1a3a] leading-tight">
           How it works
@@ -109,8 +111,8 @@ export function HowItWorks() {
         <div className="hairline mt-5 mb-10" />
         <ol className="grid md:grid-cols-3 gap-5">
           {steps.map((step, index) => (
-            <li key={step.title} className="rounded-2xl border border-[#eadfd4] bg-white p-6 sm:p-7">
-              <p className="font-display text-4xl text-[#9a4a86] leading-none">{index + 1}</p>
+            <li key={step.title} className="soft-card rounded-2xl border border-[#eadfd4] bg-white p-6 sm:p-7">
+              <p className="step-mark font-display text-4xl text-[#9a4a86] leading-none">{index + 1}</p>
               <h3 className="font-display text-2xl text-[#2c1a3a] mt-4">{step.title}</h3>
               <p className="mt-3 text-[#2c1a3a]/75 leading-relaxed">{step.body}</p>
             </li>
@@ -123,7 +125,7 @@ export function HowItWorks() {
 
 export function FreedomIntensive() {
   return (
-    <section id="freedom" className="py-16 sm:py-24 px-5 bg-blush">
+    <section id="freedom" className="rise py-16 sm:py-24 px-5 bg-blush">
       <div className="max-w-6xl mx-auto">
         <p className="section-kicker">Hypnosis in Nashville and online</p>
         <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-[#2c1a3a] mt-3 leading-tight">
@@ -139,8 +141,8 @@ export function FreedomIntensive() {
               key={offer.name}
               className={`relative flex flex-col rounded-2xl p-6 sm:p-7 ${
                 offer.signature
-                  ? "border-2 border-[#9a4a86] bg-white shadow-md shadow-[#9a4a86]/10"
-                  : "border border-[#eadfd4] bg-white"
+                  ? "signature-frame bg-white"
+                  : "soft-card border border-[#eadfd4] bg-white"
               }`}
             >
               {offer.signature && (
@@ -179,7 +181,7 @@ export function FreedomIntensive() {
 
 export function AboutIvy() {
   return (
-    <section id="about" className="py-16 sm:py-24 px-5 bg-blush">
+    <section id="about" className="rise py-16 sm:py-24 px-5 bg-blush">
       <div className="max-w-5xl mx-auto grid md:grid-cols-[16rem_minmax(0,1fr)] lg:grid-cols-[18rem_minmax(0,1fr)] gap-10 lg:gap-16 items-start">
         <PhotoSpot className="max-w-xs mx-auto md:max-w-none md:mx-0 md:sticky md:top-28" />
         <div>
@@ -214,7 +216,7 @@ export function AboutIvy() {
 
 export function CommonQuestions() {
   return (
-    <section id="questions" className="py-16 sm:py-24 px-5 bg-cream">
+    <section id="questions" className="rise py-16 sm:py-24 px-5 bg-cream">
       <div className="max-w-3xl mx-auto">
         <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-[#2c1a3a] leading-tight">
           Common questions
@@ -235,7 +237,7 @@ export function CommonQuestions() {
 
 export function FinalCta() {
   return (
-    <section id="contact" className="py-16 sm:py-24 px-5 bg-blush">
+    <section id="contact" className="rise py-16 sm:py-24 px-5 bg-blush">
       <div className="max-w-2xl mx-auto text-center">
         <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-[#2c1a3a] leading-tight text-balance">
           Ready for something to finally feel different?

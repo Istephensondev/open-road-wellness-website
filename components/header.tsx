@@ -69,11 +69,13 @@ export function Header() {
                 }
               }}
             >
-              <img
-                src={LOGO_SRC}
-                alt=""
-                className="h-11 w-11 sm:h-12 sm:w-12 rounded-full shrink-0"
-              />
+              <span className="logo-halo shrink-0">
+                <img
+                  src={LOGO_SRC}
+                  alt=""
+                  className="h-11 w-11 sm:h-12 sm:w-12 rounded-full"
+                />
+              </span>
               <span className="font-display brand-wordmark text-base sm:text-lg md:text-xl leading-none truncate">
                 {SITE_NAME}
               </span>

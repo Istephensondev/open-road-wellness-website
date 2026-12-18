@@ -275,18 +275,238 @@
   border-radius: 2rem;
 }
 
+@property --angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+@keyframes spin-angle {
+  to { --angle: 360deg; }
+}
+
+@keyframes filament {
+  to { background-position: 200% 50%; }
+}
+
+@keyframes rise-in {
+  from { opacity: 0; transform: translateY(22px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes sun-pulse {
+  0%, 100% { transform: scale(1); opacity: 0.72; }
+  50% { transform: scale(1.18); opacity: 1; }
+}
+
+@keyframes spark-drift {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(12px, -18px, 0); }
+}
+
+@keyframes cta-breathe {
+  0%, 100% { box-shadow: 0 10px 28px rgba(154, 74, 134, 0.18); }
+  50% { box-shadow: 0 16px 40px rgba(154, 74, 134, 0.4); }
+}
+
+@keyframes portrait-drift {
+  from { transform: scale(1.02); }
+  to { transform: scale(1.08); }
+}
+
+@keyframes orbit-dot {
+  to { offset-distance: 100%; }
+}
+
 .bg-sunburst {
   background-color: #fbf6ef;
   background-image:
-    radial-gradient(circle at 50% 22%, rgba(255, 214, 64, 0.55) 0%, rgba(255, 214, 64, 0) 18%),
-    radial-gradient(ellipse 130% 90% at 50% -8%, rgba(255, 92, 168, 0.28) 0%, rgba(90, 150, 255, 0.18) 34%, rgba(80, 210, 150, 0.14) 58%, transparent 78%);
+    radial-gradient(circle at 50% 18%, rgba(255, 214, 64, 0.35) 0%, rgba(255, 214, 64, 0) 22%),
+    radial-gradient(ellipse 130% 90% at 50% -8%, rgba(255, 92, 168, 0.22) 0%, rgba(90, 150, 255, 0.14) 34%, rgba(80, 210, 150, 0.1) 58%, transparent 78%);
+}
+
+.sun-field {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.sun-rays,
+.sun-rays-reverse {
+  position: absolute;
+  left: 50%;
+  top: 6%;
+  width: 140vmax;
+  height: 140vmax;
+  margin-left: -70vmax;
+  margin-top: -70vmax;
+  background: repeating-conic-gradient(
+    from 0deg,
+    rgba(255, 214, 64, 0.22) 0deg 4deg,
+    transparent 4deg 16deg
+  );
+  mask-image: radial-gradient(circle, #000 0%, transparent 62%);
+  animation: spin-slow 110s linear infinite;
+}
+
+.sun-rays-reverse {
+  background: repeating-conic-gradient(
+    from 8deg,
+    rgba(255, 77, 141, 0.12) 0deg 2deg,
+    rgba(61, 139, 255, 0.1) 2deg 5deg,
+    transparent 5deg 18deg
+  );
+  animation-duration: 160s;
+  animation-direction: reverse;
+  opacity: 0.85;
+}
+
+.sun-core {
+  position: absolute;
+  left: 50%;
+  top: 7%;
+  width: 16rem;
+  height: 16rem;
+  margin-left: -8rem;
+  border-radius: 999px;
+  background: radial-gradient(circle, rgba(255, 236, 160, 0.95) 0%, rgba(255, 196, 92, 0.35) 38%, transparent 70%);
+  filter: blur(2px);
+  animation: sun-pulse 7s ease-in-out infinite;
+}
+
+.sun-spark {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: #fff8dc;
+  box-shadow: 0 0 14px 5px rgba(255, 214, 64, 0.75);
+  animation: spark-drift 8s ease-in-out infinite;
+}
+
+.sun-spark-a { top: 18%; left: 18%; animation-duration: 9s; }
+.sun-spark-b { top: 28%; right: 16%; animation-duration: 11s; animation-delay: -3s; }
+.sun-spark-c { top: 8%; left: 62%; width: 4px; height: 4px; animation-duration: 7s; animation-delay: -1.5s; }
+
+.hero-line {
+  animation: rise-in 0.9s ease both;
+}
+
+.hero-delay-1 { animation-delay: 0.12s; }
+.hero-delay-2 { animation-delay: 0.24s; }
+.hero-delay-3 { animation-delay: 0.4s; }
+
+.cta-glow {
+  animation: cta-breathe 3.8s ease-in-out infinite;
+}
+
+.rise {
+  animation: rise-in both;
+  animation-timeline: view();
+  animation-range: entry 0% entry 28%;
+}
+
+.soft-card {
+  transition: transform 0.45s ease, box-shadow 0.45s ease, border-color 0.45s ease;
+}
+
+.soft-card:hover {
+  transform: translateY(-6px);
+  border-color: #e4c7a2;
+  box-shadow: 0 18px 40px rgba(44, 26, 58, 0.08);
+}
+
+.signature-frame {
+  background:
+    linear-gradient(#fff, #fff) padding-box,
+    conic-gradient(from var(--angle), #7c4dff, #3d8bff, #3ddc97, #ffe14d, #ff8a3d, #ff4d8d, #7c4dff) border-box;
+  border: 2px solid transparent;
+  animation: spin-angle 8s linear infinite;
+}
+
+.step-mark {
+  position: relative;
+  display: inline-block;
+}
+
+.step-mark::after {
+  content: "";
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: #c9a227;
+  box-shadow: 0 0 0 4px rgba(201, 162, 39, 0.18);
+  offset-path: circle(22px at 40% 55%);
+  offset-distance: 0%;
+  animation: orbit-dot 7s linear infinite;
+}
+
+.portrait-frame {
+  overflow: hidden;
+  border-radius: 1.5rem;
+  border: 1px solid #eadfd4;
+}
+
+.portrait-frame img {
+  border: 0;
+  border-radius: 0;
+  animation: portrait-drift 16s ease-in-out infinite alternate;
+}
+
+.logo-halo {
+  position: relative;
+  display: inline-flex;
+  border-radius: 999px;
+  isolation: isolate;
+}
+
+.logo-halo::before {
+  content: "";
+  position: absolute;
+  inset: -3px;
+  border-radius: inherit;
+  padding: 2px;
+  background: conic-gradient(from var(--angle), transparent 0 62%, #ffe14d 76%, #ff4d8d 88%, #3d8bff 100%);
+  animation: spin-angle 9s linear infinite;
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  z-index: -1;
 }
 
 .rainbow-rule {
   width: 7.5rem;
   height: 4px;
   border-radius: 999px;
-  background: linear-gradient(90deg, #7c4dff, #3d8bff, #3ddc97, #ffe14d, #ff8a3d, #ff4d8d);
+  background: linear-gradient(90deg, #7c4dff, #3d8bff, #3ddc97, #ffe14d, #ff8a3d, #ff4d8d, #7c4dff);
+  background-size: 200% 100%;
+  animation: filament 7s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sun-rays,
+  .sun-rays-reverse,
+  .sun-core,
+  .sun-spark,
+  .hero-line,
+  .cta-glow,
+  .rise,
+  .signature-frame,
+  .step-mark::after,
+  .portrait-frame img,
+  .logo-halo::before,
+  .hairline,
+  .rainbow-rule {
+    animation: none;
+  }
+
+  .rise,
+  .hero-line {
+    opacity: 1;
+    transform: none;
+  }
 }
 
 .bg-blush {
@@ -318,7 +538,10 @@
 }
 
 .hairline {
-  width: 3rem;
-  height: 1px;
-  background: linear-gradient(90deg, #c9a227, #9a4a86);
+  width: 4.5rem;
+  height: 2px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #c9a227, #9a4a86, #3d8bff, #c9a227);
+  background-size: 200% 100%;
+  animation: filament 5.5s linear infinite;
 }
