@@ -86,18 +86,12 @@ export function Willpower() {
       <div className="max-w-2xl mx-auto">
         <p className="section-kicker">Why willpower isn&apos;t enough</p>
         <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-[#2c1a3a] mt-3 leading-tight">
-          You already know what you want to change. So why is it so hard?
+          You know what you want to change. So why does it feel so hard?
         </h2>
         <div className="hairline mt-5 mb-6" />
         <div className="space-y-4 text-[#2c1a3a]/75 text-base md:text-lg leading-relaxed">
           <p>
-            You’ve promised yourself “this is the last one.” You’ve downloaded the apps, made the lists, and started over on Monday more times than you can count. It’s not because you’re weak or lazy.
-          </p>
-          <p>
-            Most habits don’t live in the thinking part of your mind. They live in the subconscious, the part that runs on autopilot, reacts to stress and repeats what it knows. Willpower argues with it. Hypnosis talks to it.
-          </p>
-          <p>
-            When the subconscious mind learns a new pattern, change stops feeling like a constant fight. It starts to feel natural.
+            It&apos;s not about willpower, and it&apos;s not about you. Most habits live in the subconscious, the part of your mind that runs on autopilot and holds on to what feels familiar. Willpower tries to argue with it. Hypnosis gently speaks to it. When your subconscious learns a new pattern, change starts to feel natural.
           </p>
         </div>
       </div>
