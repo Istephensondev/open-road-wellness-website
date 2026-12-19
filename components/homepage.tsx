@@ -191,7 +191,7 @@ export function AboutIvy() {
           <div className="hairline mt-5 mb-6" />
           <div className="space-y-4 text-[#24352b]/75 text-base md:text-lg leading-relaxed">
             <p>
-              I&apos;m a certified hypnotist and NLP practitioner. I work with people in Nashville and online.
+              I&apos;m a certified hypnotist through the American School of Hypnosis, and an NLP practitioner. I work with people in Nashville and online.
             </p>
             <p>
               Hypnosis helped me break patterns I&apos;d carried for years. The habits that feel impossible usually aren&apos;t a willpower problem. They run on autopilot, in the subconscious, and that&apos;s where we work.
@@ -204,7 +204,7 @@ export function AboutIvy() {
             </p>
           </div>
           <p className="mt-6 text-sm text-[#24352b]/70 leading-relaxed">
-            Certified Hypnotist · American School of Hypnosis
+            Certified through the American School of Hypnosis
             <br />
             NLP Practitioner
           </p>
