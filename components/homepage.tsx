@@ -14,7 +14,7 @@ export function PhotoSpot({ className = "" }: { className?: string }) {
       <img
         src="/images/ivy-headshot.jpg"
         alt="Ivy"
-        className="aspect-[3/4] w-full object-cover object-[center_20%]"
+        className="aspect-[3/4] w-full object-cover object-center"
       />
     </div>
   )
@@ -182,9 +182,9 @@ export function FreedomIntensive() {
 export function AboutIvy() {
   return (
     <section id="about" className="rise py-16 sm:py-24 px-5 bg-blush">
-      <div className="mx-auto flex max-w-6xl flex-col items-center gap-10 md:flex-row md:items-start md:gap-14">
-        <PhotoSpot className="w-full max-w-[16rem] shrink-0" />
-        <div className="w-full max-w-3xl">
+      <div className="mx-auto flex w-full max-w-5xl flex-col items-stretch gap-8 md:flex-row md:items-start md:gap-14">
+        <PhotoSpot className="w-full shrink-0 md:w-72" />
+        <div className="min-w-0 flex-1">
           <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-[#24352b] leading-tight">
             Hi, I&apos;m Ivy.
           </h2>
