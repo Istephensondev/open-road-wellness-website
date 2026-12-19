@@ -1,8 +1,8 @@
 # Ivy the Hypnotist | Certified Hypnotist and NLP Coach
 
-Website for **Ivy the Hypnotist** (`www.ivythehypnotist.com`) — hypnosis and NLP coaching in Nashville, TN, and online.
+Website for **Ivy the Hypnotist** (`www.awakenedwaywellness.com`) — hypnosis and NLP coaching in Nashville, TN, and online.
 
-The public inbox is `info@ivythehypnotist.com`.
+The public inbox is `info@awakenedwaywellness.com`.
 
 This is a [Next.js](https://nextjs.org) project bootstrapped with [v0](https://v0.app).
 

@@ -1,11 +1,11 @@
-# Domain: ivythehypnotist.com
+# Domain: awakenedwaywellness.com
 
-The public site is **https://www.ivythehypnotist.com** (`SITE_URL` in `lib/site.ts`). The public name is Ivy the Hypnotist, certified hypnotist and NLP coach. There is no legal business name on the site.
+The public site is **https://www.awakenedwaywellness.com** (`SITE_URL` in `lib/site.ts`). The public name on the pages is Ivy the Hypnotist, certified hypnotist and NLP coach.
 
-`ivythehypnotist.com` is registered at Vercel. Add both `ivythehypnotist.com` and `www.ivythehypnotist.com` under the website project in **Settings → Domains**, and keep **www.ivythehypnotist.com** as the primary domain so the plain address redirects to `www`.
+`awakenedwaywellness.com` and `www.awakenedwaywellness.com` are attached to this Vercel project. Keep **www.awakenedwaywellness.com** as the address visitors use. The plain address redirects to `www`.
 
-The older addresses `awakenedwaywellness.com`, `openroadwellness.org`, and `5dunleashed.com` should redirect to `https://www.ivythehypnotist.com`. Those redirects are in `next.config.mjs` and only work after each domain is attached to this Vercel project.
+`ivythehypnotist.com` is being removed. While it is still attached, it redirects to `https://www.awakenedwaywellness.com`. `openroadwellness.org` and `5dunleashed.com` redirect there too, after each domain is attached to this project.
 
-Mail is **info@ivythehypnotist.com** on Zoho. The website forms send to that address. The Zoho mail records are on `ivythehypnotist.com` in Vercel DNS. Leave those MX and TXT records in place.
+Mail is **info@awakenedwaywellness.com** on Zoho. The website forms send to that address. The Zoho and MailerLite records are on `awakenedwaywellness.com` in Vercel DNS. Leave those MX, TXT, and CNAME records in place.
 
 `/chair-yoga`, `/chair-dance-and-yoga`, `/chair-yoga-and-dance`, `/gentle-movement`, and `/senior-living-wellness` redirect to `/` in `next.config.mjs`.
