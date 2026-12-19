@@ -1,5 +1,6 @@
 import { SITE_NAME, SITE_TAGLINE } from "@/lib/site"
 import { CONSULTATION_URL, primaryButtonClass } from "@/components/homepage"
+import { NewsletterForm } from "@/components/newsletter"
 
 export function Hero() {
   return (
@@ -14,7 +15,7 @@ export function Hero() {
         </div>
       </div>
       <div className="hero-veil" aria-hidden="true" />
-      <div className="relative z-10 max-w-3xl mx-auto px-5 pt-28 sm:pt-32 md:pt-36 pb-36 sm:pb-44">
+      <div className="relative z-10 max-w-3xl mx-auto px-5 pt-28 sm:pt-32 md:pt-36 pb-44 sm:pb-52">
         <div className="flex flex-col items-center text-center">
           <h1 className="hero-line font-display brand-wordmark text-4xl sm:text-6xl md:text-7xl leading-[1.02] text-balance">
             {SITE_NAME}
@@ -44,6 +45,9 @@ export function Hero() {
             <p className="mt-2 text-sm font-medium text-[#2c5238]">
               Founding client rate: the Freedom Intensive for $297 (regularly $497), for my first 5 clients only.
             </p>
+            <div className="mt-6 w-full">
+              <NewsletterForm id="hero-email" />
+            </div>
           </div>
         </div>
       </div>
