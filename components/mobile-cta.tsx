@@ -25,7 +25,7 @@ export function MobileCta() {
           Call {SITE_PHONE}
         </a>
         <a
-          href="https://calendly.com/ivythehypnotist-info/30min"
+          href="https://calendly.com/awakenedwaywellness-info/30min"
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex min-h-12 items-center justify-center rounded-full bg-[#8f5356] px-3 text-sm font-medium text-white active:scale-[0.98] text-center"

@@ -90,7 +90,7 @@ export function Header() {
               {showBook && (
                 <li className="ml-2">
                   <a
-                    href="https://calendly.com/ivythehypnotist-info/30min"
+                    href="https://calendly.com/awakenedwaywellness-info/30min"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center bg-[#8f5356] text-white hover:bg-[#734044] font-sans font-medium rounded-full px-5 py-2 text-sm"
@@ -146,7 +146,7 @@ export function Header() {
             {showBook && (
               <li className="pt-1">
                 <a
-                  href="https://calendly.com/ivythehypnotist-info/30min"
+                  href="https://calendly.com/awakenedwaywellness-info/30min"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex w-full items-center justify-center bg-[#8f5356] text-white hover:bg-[#734044] font-sans font-medium rounded-full min-h-12"

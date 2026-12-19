@@ -1,6 +1,6 @@
 import { SITE_EMAIL, SITE_PHONE, SITE_PHONE_E164 } from "@/lib/site"
 
-export const CONSULTATION_URL = "https://calendly.com/ivythehypnotist-info/30min"
+export const CONSULTATION_URL = "https://calendly.com/awakenedwaywellness-info/30min"
 
 export const primaryButtonClass =
   "inline-flex min-h-12 items-center justify-center rounded-full bg-[#8f5356] px-6 sm:px-8 text-base font-medium text-white hover:bg-[#734044] transition-colors text-center"
