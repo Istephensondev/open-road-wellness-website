@@ -1,6 +1,6 @@
 # Domain: awakenedwaywellness.com
 
-The public site is **https://www.awakenedwaywellness.com** (`SITE_URL` in `lib/site.ts`). The public name on the pages is Ivy the Hypnotist, certified hypnotist and NLP coach.
+The public site is **https://www.awakenedwaywellness.com** (`SITE_URL` in `lib/site.ts`). The public name on the pages is Awakened Way Wellness.
 
 `awakenedwaywellness.com` and `www.awakenedwaywellness.com` are attached to this Vercel project. Keep **www.awakenedwaywellness.com** as the address visitors use. The plain address redirects to `www`.
 

@@ -51,7 +51,7 @@ export function Contact() {
   }
 
   const fieldClass =
-    "w-full bg-[#fbf5f3] text-[#3c2a2c] placeholder:text-[#3c2a2c]/35 border border-[#ead5d1] focus-visible:ring-2 focus-visible:ring-[#8f5356]/40 py-5 px-4 rounded-xl text-base"
+    "w-full bg-[#f4f7f1] text-[#24352b] placeholder:text-[#24352b]/35 border border-[#d3e3d0] focus-visible:ring-2 focus-visible:ring-[#3d6b4a]/40 py-5 px-4 rounded-xl text-base"
 
   return (
     <section
@@ -62,11 +62,11 @@ export function Contact() {
       <div className="max-w-5xl mx-auto grid lg:grid-cols-[0.9fr_1.1fr] gap-10 lg:gap-16 items-start">
         <div>
           <p className="section-kicker">Get started</p>
-          <h2 id="contact-heading" className="font-display text-3xl sm:text-4xl md:text-5xl text-[#3c2a2c] mt-3 leading-tight">
+          <h2 id="contact-heading" className="font-display text-3xl sm:text-4xl md:text-5xl text-[#24352b] mt-3 leading-tight">
             Let&apos;s connect
           </h2>
           <div className="hairline mt-5 mb-6" />
-          <p className="text-[#3c2a2c]/70 leading-relaxed text-base md:text-lg mb-8">
+          <p className="text-[#24352b]/70 leading-relaxed text-base md:text-lg mb-8">
             Schedule a consultation, book a session, or send a note about hypnosis or meditation.
           </p>
 
@@ -75,7 +75,7 @@ export function Contact() {
               href={bookSessionUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center min-h-12 rounded-full bg-[#8f5356] text-white hover:bg-[#734044] px-6 text-base font-medium transition-colors"
+              className="inline-flex items-center justify-center min-h-12 rounded-full bg-[#3d6b4a] text-white hover:bg-[#2c5238] px-6 text-base font-medium transition-colors"
             >
               Book a Session
             </a>
@@ -83,29 +83,29 @@ export function Contact() {
               href={consultationUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center min-h-12 rounded-full border border-[#3c2a2c]/15 bg-white text-[#3c2a2c] hover:bg-[#fbf5f3] px-6 text-base font-medium transition-colors"
+              className="inline-flex items-center justify-center min-h-12 rounded-full border border-[#24352b]/15 bg-white text-[#24352b] hover:bg-[#f4f7f1] px-6 text-base font-medium transition-colors"
             >
               Schedule a Consultation
             </a>
           </div>
 
-          <div className="space-y-3 text-[#3c2a2c]/70 text-sm sm:text-base leading-relaxed">
+          <div className="space-y-3 text-[#24352b]/70 text-sm sm:text-base leading-relaxed">
             <p>{SERVICE_AREAS_WITH_VIRTUAL}</p>
             <p>
-              <a href={`tel:${SITE_PHONE_E164}`} className="text-[#8f5356] hover:underline">{SITE_PHONE}</a>
+              <a href={`tel:${SITE_PHONE_E164}`} className="text-[#3d6b4a] hover:underline">{SITE_PHONE}</a>
             </p>
             <p>
-              <a href={`mailto:${SITE_EMAIL}`} className="text-[#8f5356] hover:underline break-all">{SITE_EMAIL}</a>
+              <a href={`mailto:${SITE_EMAIL}`} className="text-[#3d6b4a] hover:underline break-all">{SITE_EMAIL}</a>
             </p>
           </div>
         </div>
 
-        <div className="bg-white border border-[#ead5d1] rounded-2xl p-5 sm:p-8">
-          <p className="text-sm text-[#3c2a2c]/50 mb-6">Or send a message</p>
+        <div className="bg-white border border-[#d3e3d0] rounded-2xl p-5 sm:p-8">
+          <p className="text-sm text-[#24352b]/50 mb-6">Or send a message</p>
           <form onSubmit={handleSubmit} className="space-y-5">
             <div className="grid md:grid-cols-2 gap-5">
               <div>
-                <label htmlFor="name" className="block text-[#3c2a2c] text-sm font-medium mb-2">
+                <label htmlFor="name" className="block text-[#24352b] text-sm font-medium mb-2">
                   Your Name
                 </label>
                 <Input
@@ -120,7 +120,7 @@ export function Contact() {
                 />
               </div>
               <div>
-                <label htmlFor="email" className="block text-[#3c2a2c] text-sm font-medium mb-2">
+                <label htmlFor="email" className="block text-[#24352b] text-sm font-medium mb-2">
                   Email Address
                 </label>
                 <Input
@@ -137,7 +137,7 @@ export function Contact() {
             </div>
 
             <div>
-              <label htmlFor="service" className="block text-[#3c2a2c] text-sm font-medium mb-2">
+              <label htmlFor="service" className="block text-[#24352b] text-sm font-medium mb-2">
                 Service Interest
               </label>
               <select
@@ -158,7 +158,7 @@ export function Contact() {
             </div>
 
             <div>
-              <label htmlFor="message" className="block text-[#3c2a2c] text-sm font-medium mb-2">
+              <label htmlFor="message" className="block text-[#24352b] text-sm font-medium mb-2">
                 Your Message
               </label>
               <Textarea
@@ -175,7 +175,7 @@ export function Contact() {
 
             <Button
               type="submit"
-              className="w-full bg-[#8f5356] text-white hover:bg-[#734044] font-sans py-6 rounded-full shadow-none text-base font-medium"
+              className="w-full bg-[#3d6b4a] text-white hover:bg-[#2c5238] font-sans py-6 rounded-full shadow-none text-base font-medium"
             >
               Send Message
             </Button>

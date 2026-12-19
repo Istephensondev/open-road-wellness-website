@@ -37,11 +37,11 @@ export function AboutServices() {
       <section id="about" className="py-16 sm:py-24 px-5 bg-cream">
         <div className="max-w-2xl mx-auto text-center">
           <p className="section-kicker">About</p>
-          <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-[#3c2a2c] mt-3 leading-tight">
+          <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-[#24352b] mt-3 leading-tight">
             Hi, I&apos;m Ivy.
           </h2>
           <div className="hairline mx-auto mt-5 mb-6" />
-          <div className="space-y-4 text-[#3c2a2c]/75 leading-relaxed text-base md:text-lg">
+          <div className="space-y-4 text-[#24352b]/75 leading-relaxed text-base md:text-lg">
             <p>
               I&apos;m a certified hypnotist and NLP practitioner. I work with people in Nashville and online.
             </p>
@@ -54,7 +54,7 @@ export function AboutServices() {
             <p>
               If you&apos;re ready to let go of an old habit, feel calmer, or trust yourself again, start with a free conversation. No pressure. We&apos;ll see if this is the right fit.
             </p>
-            <p className="font-semibold text-[#3c2a2c]">
+            <p className="font-semibold text-[#24352b]">
               Let&apos;s talk about what&apos;s possible for you.
             </p>
           </div>
@@ -62,7 +62,7 @@ export function AboutServices() {
             href={CONSULTATION_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-8 inline-flex min-h-12 items-center justify-center rounded-full bg-[#8f5356] px-7 text-base font-medium text-white hover:bg-[#734044] transition-colors"
+            className="mt-8 inline-flex min-h-12 items-center justify-center rounded-full bg-[#3d6b4a] px-7 text-base font-medium text-white hover:bg-[#2c5238] transition-colors"
           >
             Book Your Free Consultation
           </a>
@@ -73,7 +73,7 @@ export function AboutServices() {
         <div className="max-w-6xl mx-auto">
           <div className="max-w-2xl mb-10 sm:mb-14">
             <p className="section-kicker">What we offer</p>
-            <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-[#3c2a2c] mt-3 leading-tight">
+            <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-[#24352b] mt-3 leading-tight">
               Services
             </h2>
             <div className="hairline mt-5" />
@@ -82,15 +82,15 @@ export function AboutServices() {
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
             {services.map((service) => (
               <a key={service.title} href={service.href} className="block group">
-                <Card className="h-full border border-[#ead5d1] bg-white shadow-none hover:shadow-md hover:border-[#dcc9b8] transition-all duration-300">
+                <Card className="h-full border border-[#d3e3d0] bg-white shadow-none hover:shadow-md hover:border-[#b7d0b4] transition-all duration-300">
                   <div className="p-6 sm:p-7">
-                    <div className="inline-flex h-11 w-11 items-center justify-center rounded-full bg-[#f7ebe8] text-[#8f5356] mb-5">
+                    <div className="inline-flex h-11 w-11 items-center justify-center rounded-full bg-[#e7f0e4] text-[#3d6b4a] mb-5">
                       {service.icon}
                     </div>
-                    <CardTitle className="font-display text-2xl font-medium text-[#3c2a2c] mb-3 group-hover:text-[#8f5356] transition-colors">
+                    <CardTitle className="font-display text-2xl font-medium text-[#24352b] mb-3 group-hover:text-[#3d6b4a] transition-colors">
                       {service.title}
                     </CardTitle>
-                    <CardDescription className="text-[#3c2a2c]/70 leading-relaxed text-[0.95rem]">
+                    <CardDescription className="text-[#24352b]/70 leading-relaxed text-[0.95rem]">
                       {service.description}
                     </CardDescription>
                   </div>

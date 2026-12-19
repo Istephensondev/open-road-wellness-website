@@ -63,24 +63,24 @@ export default async function SeoServicePage({
           <p className="section-kicker mb-4">
             {SITE_NAME}
           </p>
-          <h1 className="font-display text-3xl sm:text-4xl md:text-5xl text-[#3c2a2c] mb-6 leading-tight text-balance">
+          <h1 className="font-display text-3xl sm:text-4xl md:text-5xl text-[#24352b] mb-6 leading-tight text-balance">
             {page.h1}
           </h1>
           <div className="hairline mb-8" />
-          <p className="text-[#3c2a2c]/75 text-lg leading-relaxed mb-6">
+          <p className="text-[#24352b]/75 text-lg leading-relaxed mb-6">
             {page.intro}
           </p>
           {page.body.map((paragraph) => (
-            <p key={paragraph.slice(0, 40)} className="text-[#3c2a2c]/75 text-lg leading-relaxed mb-6">
+            <p key={paragraph.slice(0, 40)} className="text-[#24352b]/75 text-lg leading-relaxed mb-6">
               {paragraph}
             </p>
           ))}
-          <p className="text-[#3c2a2c]/75 text-lg leading-relaxed mb-10">
+          <p className="text-[#24352b]/75 text-lg leading-relaxed mb-10">
             {page.closing}
           </p>
           <a
             href="/#contact"
-            className="inline-flex items-center justify-center bg-[#8f5356] text-white hover:bg-[#734044] px-8 py-4 rounded-full text-base font-medium w-full sm:w-auto min-h-12"
+            className="inline-flex items-center justify-center bg-[#3d6b4a] text-white hover:bg-[#2c5238] px-8 py-4 rounded-full text-base font-medium w-full sm:w-auto min-h-12"
           >
             Get in Touch
           </a>

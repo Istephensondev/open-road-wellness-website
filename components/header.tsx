@@ -2,7 +2,6 @@
 
 import { useState, useEffect } from "react"
 import { SITE_NAME } from "@/lib/site"
-import { LogoMark } from "@/components/logo-mark"
 
 export function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
@@ -46,23 +45,23 @@ export function Header() {
       {isMenuOpen && (
         <button
           type="button"
-          className="fixed inset-0 z-40 bg-[#3c2a2c]/30 md:hidden"
+          className="fixed inset-0 z-40 bg-[#24352b]/30 md:hidden"
           aria-label="Close menu"
           onClick={() => setIsMenuOpen(false)}
         />
       )}
       <header
-        className={`fixed top-[max(0.75rem,env(safe-area-inset-top))] left-3 right-3 sm:top-4 sm:left-4 sm:right-4 z-50 max-w-5xl mx-auto rounded-full border border-[#e7d5d0]/80 bg-[#fbf5f3]/85 backdrop-blur-md transition-[box-shadow,padding] duration-300 ${
+        className={`fixed top-[max(0.75rem,env(safe-area-inset-top))] left-3 right-3 sm:top-4 sm:left-4 sm:right-4 z-50 max-w-5xl mx-auto rounded-full border border-[#c9dcc6]/80 bg-[#f4f7f1]/85 backdrop-blur-md transition-[box-shadow,padding] duration-300 ${
           isScrolled
-            ? "shadow-md shadow-[#3c2a2c]/10 py-1.5 px-3 sm:px-4"
-            : "shadow-sm shadow-[#3c2a2c]/6 py-2 px-3 sm:px-5"
+            ? "shadow-md shadow-[#24352b]/10 py-1.5 px-3 sm:px-4"
+            : "shadow-sm shadow-[#24352b]/6 py-2 px-3 sm:px-5"
         }`}
       >
         <nav aria-label="Main navigation">
           <div className="flex items-center justify-between">
             <a
               href="/"
-              className="flex items-center gap-2.5 min-w-0 text-[#3c2a2c] hover:opacity-80 transition-opacity"
+              className="flex items-center gap-2.5 min-w-0 text-[#24352b] hover:opacity-80 transition-opacity"
               onClick={(e) => {
                 if (window.location.pathname === "/") {
                   e.preventDefault()
@@ -70,8 +69,7 @@ export function Header() {
                 }
               }}
             >
-              <LogoMark className="h-9 w-9 sm:h-10 sm:w-10 shrink-0" />
-              <span className="font-display brand-wordmark text-base sm:text-lg md:text-xl leading-none truncate">
+              <span className="font-display brand-wordmark text-base sm:text-lg md:text-xl leading-none">
                 {SITE_NAME}
               </span>
             </a>
@@ -81,7 +79,7 @@ export function Header() {
                 <li key={item.id}>
                   <button
                     onClick={() => scrollToSection(item.id)}
-                    className="text-sm font-sans font-medium px-4 py-2 rounded-full text-[#3c2a2c]/70 hover:text-[#3c2a2c] hover:bg-[#3c2a2c]/5 transition-colors"
+                    className="text-sm font-sans font-medium px-4 py-2 rounded-full text-[#24352b]/70 hover:text-[#24352b] hover:bg-[#24352b]/5 transition-colors"
                   >
                     {item.label}
                   </button>
@@ -93,7 +91,7 @@ export function Header() {
                     href="https://calendly.com/awakenedwaywellness-info/30min"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center bg-[#8f5356] text-white hover:bg-[#734044] font-sans font-medium rounded-full px-5 py-2 text-sm"
+                    className="inline-flex items-center bg-[#3d6b4a] text-white hover:bg-[#2c5238] font-sans font-medium rounded-full px-5 py-2 text-sm"
                   >
                     Book your free consultation
                   </a>
@@ -102,7 +100,7 @@ export function Header() {
             </ul>
 
             <button
-              className="md:hidden min-h-11 min-w-11 p-2 rounded-full text-[#3c2a2c] hover:bg-[#3c2a2c]/5 transition-colors inline-flex items-center justify-center"
+              className="md:hidden min-h-11 min-w-11 p-2 rounded-full text-[#24352b] hover:bg-[#24352b]/5 transition-colors inline-flex items-center justify-center"
               onClick={() => setIsMenuOpen(!isMenuOpen)}
               aria-expanded={isMenuOpen}
               aria-controls="mobile-menu"
@@ -129,7 +127,7 @@ export function Header() {
       {isMenuOpen && (
         <div
           id="mobile-menu"
-          className="fixed left-3 right-3 z-50 md:hidden rounded-2xl border border-[#e7d5d0] bg-[#fbf5f3] shadow-xl p-3 animate-scale-in"
+          className="fixed left-3 right-3 z-50 md:hidden rounded-2xl border border-[#c9dcc6] bg-[#f4f7f1] shadow-xl p-3 animate-scale-in"
           style={{ top: "calc(max(0.75rem, env(safe-area-inset-top)) + 4.25rem)" }}
         >
           <ul className="flex flex-col gap-1" role="list">
@@ -137,7 +135,7 @@ export function Header() {
               <li key={item.id}>
                 <button
                   onClick={() => scrollToSection(item.id)}
-                  className="block w-full text-left py-3.5 px-4 min-h-12 rounded-xl transition-colors font-sans text-[#3c2a2c]/80 hover:text-[#3c2a2c] hover:bg-[#3c2a2c]/5"
+                  className="block w-full text-left py-3.5 px-4 min-h-12 rounded-xl transition-colors font-sans text-[#24352b]/80 hover:text-[#24352b] hover:bg-[#24352b]/5"
                 >
                   {item.label}
                 </button>
@@ -149,7 +147,7 @@ export function Header() {
                   href="https://calendly.com/awakenedwaywellness-info/30min"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex w-full items-center justify-center bg-[#8f5356] text-white hover:bg-[#734044] font-sans font-medium rounded-full min-h-12"
+                  className="inline-flex w-full items-center justify-center bg-[#3d6b4a] text-white hover:bg-[#2c5238] font-sans font-medium rounded-full min-h-12"
                   onClick={() => setIsMenuOpen(false)}
                 >
                   Book your free consultation

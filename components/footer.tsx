@@ -1,19 +1,16 @@
 import { SITE_EMAIL, SITE_LOCATION, SITE_NAME, SITE_PHONE, SITE_PHONE_E164, SITE_TAGLINE, SOCIAL } from "@/lib/site"
-import { LogoMark } from "@/components/logo-mark"
 
 export function Footer() {
   const currentYear = new Date().getFullYear()
 
   return (
-    <footer className="pt-12 sm:pt-16 px-5 bg-[#3c2a2c] text-white pb-[calc(6.5rem+env(safe-area-inset-bottom))] md:pb-12">
+    <footer className="pt-12 sm:pt-16 px-5 bg-[#24352b] text-white pb-[calc(6.5rem+env(safe-area-inset-bottom))] md:pb-12">
       <div className="max-w-5xl mx-auto">
         <div className="rainbow-rule mb-10" aria-hidden="true" />
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
           <div>
-            <div className="flex items-center gap-3 mb-4">
-              <LogoMark className="h-11 w-11 shrink-0" />
-              <h3 className="font-display italic text-xl leading-tight text-white">{SITE_NAME} | {SITE_TAGLINE}</h3>
-            </div>
+            <h3 className="font-display italic text-xl leading-tight text-white mb-4">{SITE_NAME}</h3>
+            <p className="text-sm text-white/70 leading-relaxed">{SITE_TAGLINE}</p>
           </div>
 
           <div>

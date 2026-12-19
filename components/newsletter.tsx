@@ -44,11 +44,11 @@ export function Newsletter() {
       aria-labelledby="newsletter-heading"
     >
       <div className="max-w-2xl mx-auto text-center">
-        <h2 id="newsletter-heading" className="font-display text-3xl sm:text-4xl md:text-5xl text-[#3c2a2c] leading-tight text-balance">
+        <h2 id="newsletter-heading" className="font-display text-3xl sm:text-4xl md:text-5xl text-[#24352b] leading-tight text-balance">
           Not ready to book yet? Join the newsletter.
         </h2>
         <div className="hairline mx-auto mt-5 mb-6" />
-        <p className="text-[#3c2a2c]/70 mb-8 leading-relaxed text-base sm:text-lg">
+        <p className="text-[#24352b]/70 mb-8 leading-relaxed text-base sm:text-lg">
           Occasional notes on breaking habits, calming stress, and feeling more like yourself.
         </p>
 
@@ -63,13 +63,13 @@ export function Newsletter() {
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             required
-            className="flex-1 bg-white text-[#3c2a2c] placeholder:text-[#3c2a2c]/35 border border-[#ead5d1] focus-visible:ring-2 focus-visible:ring-[#8f5356]/40 py-6 px-5 rounded-full text-base"
+            className="flex-1 bg-white text-[#24352b] placeholder:text-[#24352b]/35 border border-[#d3e3d0] focus-visible:ring-2 focus-visible:ring-[#3d6b4a]/40 py-6 px-5 rounded-full text-base"
             aria-describedby={status !== "idle" ? "newsletter-status" : undefined}
           />
           <Button
             type="submit"
             disabled={submitting}
-            className="bg-[#8f5356] text-white hover:bg-[#734044] font-sans px-8 py-6 rounded-full shadow-none text-base"
+            className="bg-[#3d6b4a] text-white hover:bg-[#2c5238] font-sans px-8 py-6 rounded-full shadow-none text-base"
           >
             Join the newsletter
           </Button>
@@ -91,7 +91,7 @@ export function Newsletter() {
           </p>
         )}
 
-        <p className="text-[#3c2a2c]/45 text-sm mt-5 font-sans">
+        <p className="text-[#24352b]/45 text-sm mt-5 font-sans">
           We respect your privacy. Unsubscribe at any time.
         </p>
       </div>
