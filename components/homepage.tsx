@@ -234,7 +234,7 @@ export function CommonQuestions() {
           <div className="aspect-video overflow-hidden rounded-2xl border border-[#d3e3d0] bg-[#24352b]">
             <iframe
               className="h-full w-full"
-              src="https://www.youtube.com/embed/QKhL9rhHhSI"
+              src="https://www.youtube.com/embed/UFnhd6vrpMI"
               title="Is Hypnosis Real? A Hypnotist Explains How It Works"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
               referrerPolicy="strict-origin-when-cross-origin"
@@ -243,7 +243,7 @@ export function CommonQuestions() {
           </div>
           <p className="mt-3 text-sm text-[#24352b]/70 leading-relaxed">
             <a
-              href="https://www.youtube.com/watch?v=QKhL9rhHhSI"
+              href="https://www.youtube.com/watch?v=UFnhd6vrpMI"
               target="_blank"
               rel="noopener noreferrer"
               className="text-[#3d6b4a] underline underline-offset-4"
