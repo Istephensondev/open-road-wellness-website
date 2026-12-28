@@ -12,8 +12,7 @@ export const SERVICE_AREAS_SENTENCE =
 export const SERVICE_AREAS_WITH_VIRTUAL =
   "I offer services in Nashville, TN, and online."
 
-export const LOGO_SRC = "/images/logo.png"
-export const OG_IMAGE = "/images/og.png"
+export const OG_IMAGE = "/images/awakened-way-icon.png"
 
 export const SOCIAL = {
   instagram: "https://instagram.com/ivythehypnotist_",
