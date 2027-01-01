@@ -1,5 +1,4 @@
-const CONSULTATION_URL = "https://calendly.com/awakenedwaywellness-info/30min"
-const SESSION_URL = "https://calendly.com/awakenedwaywellness-info/30min"
+import { CONSULTATION_URL, SESSION_URL } from "@/lib/site"
 
 const offers = [
   {
@@ -16,7 +15,7 @@ const offers = [
     price: "$100 / 60 min",
     detail: null,
     description: "One personalized hypnosis session focused on your goal.",
-    cta: "Book a Session",
+    cta: "Book a session",
     href: SESSION_URL,
     popular: false,
   },

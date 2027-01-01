@@ -1,7 +1,7 @@
 "use client"
 
 import { useEffect, useState } from "react"
-import { SITE_PHONE, SITE_PHONE_E164 } from "@/lib/site"
+import { SESSION_URL, SITE_PHONE, SITE_PHONE_E164 } from "@/lib/site"
 
 export function MobileCta() {
   const [visible, setVisible] = useState(false)
@@ -25,12 +25,12 @@ export function MobileCta() {
           Call {SITE_PHONE}
         </a>
         <a
-          href="https://calendly.com/awakenedwaywellness-info/30min"
+          href={SESSION_URL}
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex min-h-12 items-center justify-center rounded-full bg-[#3d6b4a] px-3 text-sm font-medium text-white active:scale-[0.98] text-center"
         >
-          Book your free consultation
+          Book a session
         </a>
       </div>
     </div>

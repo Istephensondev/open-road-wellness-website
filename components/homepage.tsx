@@ -1,6 +1,6 @@
-import { SITE_EMAIL, SITE_PHONE, SITE_PHONE_E164 } from "@/lib/site"
+import { CONSULTATION_URL, SESSION_URL, SITE_EMAIL, SITE_PHONE, SITE_PHONE_E164 } from "@/lib/site"
 
-export const CONSULTATION_URL = "https://calendly.com/awakenedwaywellness-info/30min"
+export { CONSULTATION_URL, SESSION_URL }
 
 export const primaryButtonClass =
   "inline-flex min-h-12 items-center justify-center rounded-full bg-[#3d6b4a] px-6 sm:px-8 text-base font-medium text-white hover:bg-[#2c5238] transition-colors text-center"
@@ -42,6 +42,8 @@ const offers = [
     detail: null,
     description: "20-minute call to talk about your goal, answer your questions and see if we’re a fit",
     signature: false,
+    cta: "Book a free consultation",
+    href: CONSULTATION_URL,
   },
   {
     name: "Freedom Intensive (Signature)",
@@ -49,6 +51,8 @@ const offers = [
     detail: "founding rate (regularly $497), or 2 payments of $149",
     description: "2-hour personalized session combining hypnosis, NLP and coaching; a custom hypnosis recording made for you; a 30-minute follow-up session; and the 90-Day Freedom Promise",
     signature: true,
+    cta: "Book a free consultation",
+    href: CONSULTATION_URL,
   },
   {
     name: "Single Session",
@@ -56,6 +60,8 @@ const offers = [
     detail: null,
     description: "A 60-minute hypnosis session for a smaller goal, or a tune-up after your Intensive",
     signature: false,
+    cta: "Book a session",
+    href: SESSION_URL,
   },
 ]
 
@@ -156,6 +162,16 @@ export function FreedomIntensive() {
               )}
               <h3 className="font-display text-2xl text-[#24352b] mt-4">{offer.name}</h3>
               <p className="mt-3 text-[#24352b]/75 leading-relaxed flex-1">{offer.description}</p>
+              {offer.cta && offer.href && (
+                <a
+                  href={offer.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={`${offer.signature ? primaryButtonClass : secondaryButtonClass} mt-6 w-full`}
+                >
+                  {offer.cta}
+                </a>
+              )}
             </article>
           ))}
         </div>
@@ -164,9 +180,14 @@ export function FreedomIntensive() {
           If the old habit creeps back within 90 days of your Freedom Intensive, come back for a reinforcement session at no cost.
         </p>
         <div className="mt-8 flex flex-col items-start gap-4">
-          <a href={CONSULTATION_URL} target="_blank" rel="noopener noreferrer" className={primaryButtonClass}>
-            Book your free consultation
-          </a>
+          <div className="flex flex-col sm:flex-row gap-3 w-full sm:w-auto">
+            <a href={SESSION_URL} target="_blank" rel="noopener noreferrer" className={primaryButtonClass}>
+              Book a session
+            </a>
+            <a href={CONSULTATION_URL} target="_blank" rel="noopener noreferrer" className={secondaryButtonClass}>
+              Book a free consultation
+            </a>
+          </div>
           <p className="text-[#24352b]/75 leading-relaxed">
             Not ready for one-on-one? Join a group hypnosis session for $25.{" "}
             <a href="#contact" className="text-[#3d6b4a] underline underline-offset-4">
@@ -266,16 +287,26 @@ export function FinalCta() {
         </h2>
         <div className="hairline mx-auto mt-5 mb-6" />
         <p className="text-[#24352b]/75 text-base md:text-lg leading-relaxed">
-          Your free 20-minute consultation is the first step. No pressure, just a real conversation about what you want to change.
+          A session is a 60-minute hypnosis appointment. A consultation is a free 20-minute call. No pressure.
         </p>
-        <a
-          href={CONSULTATION_URL}
-          target="_blank"
-          rel="noopener noreferrer"
-          className={`${primaryButtonClass} mt-8`}
-        >
-          Book your free consultation
-        </a>
+        <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3">
+          <a
+            href={SESSION_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={primaryButtonClass}
+          >
+            Book a session
+          </a>
+          <a
+            href={CONSULTATION_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={secondaryButtonClass}
+          >
+            Book a free consultation
+          </a>
+        </div>
         <p className="mt-8 text-sm sm:text-base text-[#24352b]/70 leading-relaxed">
           <a href={`tel:${SITE_PHONE_E164}`} className="text-[#3d6b4a] hover:underline">{SITE_PHONE}</a>
           {" · "}

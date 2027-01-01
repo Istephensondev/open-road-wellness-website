@@ -1,6 +1,11 @@
 export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL || "https://www.awakenedwaywellness.com"
 
+export const CONSULTATION_URL =
+  "https://calendly.com/awakenedwaywellness-info/30min"
+export const SESSION_URL =
+  "https://calendly.com/awakenedwaywellness-info/1-hour-session-awakened-way-wellness"
+
 export const SITE_NAME = "Awakened Way Wellness"
 export const SITE_TAGLINE = "Certified Hypnotist and NLP Coach"
 export const SITE_EMAIL = "info@awakenedwaywellness.com"

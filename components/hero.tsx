@@ -1,5 +1,5 @@
-import { SITE_NAME, SITE_TAGLINE } from "@/lib/site"
-import { CONSULTATION_URL, primaryButtonClass } from "@/components/homepage"
+import { CONSULTATION_URL, SESSION_URL, SITE_NAME, SITE_TAGLINE } from "@/lib/site"
+import { primaryButtonClass, secondaryButtonClass } from "@/components/homepage"
 import { NewsletterForm } from "@/components/newsletter"
 
 export function Hero() {
@@ -31,16 +31,26 @@ export function Hero() {
             Hypnosis · NLP Coaching
           </p>
           <div className="mt-8">
-            <a
-              href={CONSULTATION_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className={`${primaryButtonClass} cta-glow`}
-            >
-              Book your free consultation
-            </a>
+            <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
+              <a
+                href={SESSION_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={`${primaryButtonClass} cta-glow`}
+              >
+                Book a session
+              </a>
+              <a
+                href={CONSULTATION_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={secondaryButtonClass}
+              >
+                Book a free consultation
+              </a>
+            </div>
             <p className="mt-3 text-sm text-[#24352b]/60">
-              20 minutes. No pressure. Find out if hypnosis or NLP coaching is right for you.
+              A session is a 60-minute hypnosis appointment. A consultation is a free 20-minute call to see if we are a fit.
             </p>
             <p className="mt-2 text-sm font-medium text-[#2c5238]">
               Founding client rate: the Freedom Intensive for $297 (regularly $497), for my first 5 clients only.

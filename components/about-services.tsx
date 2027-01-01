@@ -2,7 +2,7 @@
 
 import { Card, CardDescription, CardTitle } from "@/components/ui/card"
 
-const CONSULTATION_URL = "https://calendly.com/awakenedwaywellness-info/30min"
+import { CONSULTATION_URL } from "@/lib/site"
 
 const services = [
   {

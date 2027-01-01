@@ -4,7 +4,7 @@ import { useState } from "react"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
-import { SERVICE_AREAS_WITH_VIRTUAL, SITE_EMAIL, SITE_PHONE, SITE_PHONE_E164 } from "@/lib/site"
+import { CONSULTATION_URL, SERVICE_AREAS_WITH_VIRTUAL, SESSION_URL, SITE_EMAIL, SITE_PHONE, SITE_PHONE_E164 } from "@/lib/site"
 
 export function Contact() {
   const [formData, setFormData] = useState({
@@ -15,8 +15,8 @@ export function Contact() {
   })
   const [status, setStatus] = useState<"idle" | "success" | "error">("idle")
 
-  const consultationUrl = "https://calendly.com/awakenedwaywellness-info/30min"
-  const bookSessionUrl = "https://calendly.com/awakenedwaywellness-info/30min"
+  const consultationUrl = CONSULTATION_URL
+  const bookSessionUrl = SESSION_URL
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
@@ -77,7 +77,7 @@ export function Contact() {
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center min-h-12 rounded-full bg-[#3d6b4a] text-white hover:bg-[#2c5238] px-6 text-base font-medium transition-colors"
             >
-              Book a Session
+              Book a session
             </a>
             <a
               href={consultationUrl}

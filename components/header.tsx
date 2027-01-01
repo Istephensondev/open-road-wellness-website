@@ -1,7 +1,7 @@
 "use client"
 
 import { useState, useEffect } from "react"
-import { SITE_NAME } from "@/lib/site"
+import { CONSULTATION_URL, SESSION_URL, SITE_NAME } from "@/lib/site"
 
 export function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
@@ -86,16 +86,28 @@ export function Header() {
                 </li>
               ))}
               {showBook && (
-                <li className="ml-2">
-                  <a
-                    href="https://calendly.com/awakenedwaywellness-info/30min"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center bg-[#3d6b4a] text-white hover:bg-[#2c5238] font-sans font-medium rounded-full px-5 py-2 text-sm"
-                  >
-                    Book your free consultation
-                  </a>
-                </li>
+                <>
+                  <li className="ml-2">
+                    <a
+                      href={SESSION_URL}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center bg-[#3d6b4a] text-white hover:bg-[#2c5238] font-sans font-medium rounded-full px-5 py-2 text-sm"
+                    >
+                      Book a session
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href={CONSULTATION_URL}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center border border-[#24352b]/15 bg-white text-[#24352b] hover:bg-[#f4f7f1] font-sans font-medium rounded-full px-4 py-2 text-sm"
+                    >
+                      Free consultation
+                    </a>
+                  </li>
+                </>
               )}
             </ul>
 
@@ -142,17 +154,30 @@ export function Header() {
               </li>
             ))}
             {showBook && (
-              <li className="pt-1">
-                <a
-                  href="https://calendly.com/awakenedwaywellness-info/30min"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex w-full items-center justify-center bg-[#3d6b4a] text-white hover:bg-[#2c5238] font-sans font-medium rounded-full min-h-12"
-                  onClick={() => setIsMenuOpen(false)}
-                >
-                  Book your free consultation
-                </a>
-              </li>
+              <>
+                <li className="pt-1">
+                  <a
+                    href={SESSION_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex w-full items-center justify-center bg-[#3d6b4a] text-white hover:bg-[#2c5238] font-sans font-medium rounded-full min-h-12"
+                    onClick={() => setIsMenuOpen(false)}
+                  >
+                    Book a session
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href={CONSULTATION_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex w-full items-center justify-center border border-[#24352b]/15 bg-white text-[#24352b] hover:bg-[#f4f7f1] font-sans font-medium rounded-full min-h-12"
+                    onClick={() => setIsMenuOpen(false)}
+                  >
+                    Book a free consultation
+                  </a>
+                </li>
+              </>
             )}
           </ul>
         </div>

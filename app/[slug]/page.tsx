@@ -2,7 +2,7 @@ import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
-import { SITE_NAME, SITE_URL } from "@/lib/site"
+import { CONSULTATION_URL, SESSION_URL, SITE_NAME, SITE_URL } from "@/lib/site"
 import { getSeoPage, getServiceJsonLd, seoPages } from "@/lib/seo"
 
 export const dynamicParams = false
@@ -78,12 +78,27 @@ export default async function SeoServicePage({
           <p className="text-[#24352b]/75 text-lg leading-relaxed mb-10">
             {page.closing}
           </p>
-          <a
-            href="/#contact"
-            className="inline-flex items-center justify-center bg-[#3d6b4a] text-white hover:bg-[#2c5238] px-8 py-4 rounded-full text-base font-medium w-full sm:w-auto min-h-12"
-          >
-            Get in Touch
-          </a>
+          <div className="flex flex-col sm:flex-row gap-3">
+            <a
+              href={SESSION_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center bg-[#3d6b4a] text-white hover:bg-[#2c5238] px-8 py-4 rounded-full text-base font-medium w-full sm:w-auto min-h-12"
+            >
+              Book a session
+            </a>
+            <a
+              href={CONSULTATION_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center border border-[#24352b]/15 bg-white text-[#24352b] hover:bg-[#f4f7f1] px-8 py-4 rounded-full text-base font-medium w-full sm:w-auto min-h-12"
+            >
+              Book a free consultation
+            </a>
+          </div>
+          <p className="mt-4 text-sm text-[#24352b]/65 leading-relaxed">
+            A session is a 60-minute hypnosis appointment. A consultation is a free 20-minute call.
+          </p>
         </article>
       </main>
       <Footer />
